@@ -48,6 +48,10 @@ Task labels follow this portfolio's experiment reports. The button sketch retain
 
 This board does not break out GPIO 16, so the module's default pin is replaced by GPIO 13 (and GPIO 14 / 27 for the RGB channels); the reasoning is recorded in [Module 05 — wiring](Module05/README.md#wiring--task-1).
 
+## Module 06 — LED Animation, Sound & Interactive Installations
+
+[Module 06 study log](Module06/README.md) links to the [Task 3 runner game](Module06/task3-play/README.md), with both PlatformIO projects, UART wiring, two hardware photographs and an 8.7-second gameplay video. Both controllers compiled and flashed successfully; panel brightness is capped at 48/255. A longer 30-second jump/reset demonstration and the Task 1/2 measurement and microphone evidence remain pending.
+
 ## Pre-study and Preparation
 
 - [Module 0 pre-study](00-pre-study.md): original notes, datasheet study, project idea and Wokwi evidence; retained as submitted.
@@ -75,6 +79,7 @@ Hardware/pictures/          Original hardware photographs and screenshots
 Module02/                   Bus/I2C theory and code; hardware tests pending
 Module04/                   Liquid-level and IMU experiments with partner reference material
 Module05/                   LED PWM fade; RGB and WS2812B tasks in progress
+Module06/                   HUB75 runner game, StickS3 controller, photos and video
 Reflections/                Individual reflections and documentation checklist
 sketch.ino, diagram.json    Original Wokwi preparation source
 wokwi_*.png                 Original simulation screenshots
