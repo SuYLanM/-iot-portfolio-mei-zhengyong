@@ -1,0 +1,41 @@
+Processing giga_dc_motor (platform: ststm32@20.1.0; board: giga_r1_m7; framework: arduino)
+--------------------------------------------------------------------------------
+Tool Manager: Installing platformio/tool-stm32flash @ ~0.7.0
+Downloading 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Unpacking 0% 10% 20%
+Tool Manager: tool-stm32flash@0.7.0 has been installed!
+Tool Manager: Installing platformio/tool-openocd @ ~3.1200.7
+Downloading 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Unpacking 0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100%
+Tool Manager: tool-openocd@3.1200.7 has been installed!
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/ststm32/giga_r1_m7.html
+PLATFORM: ST STM32 (20.1.0) > Arduino Giga R1 (M7 core)
+HARDWARE: STM32H747XIH6 480MHz, 511.35KB RAM, 768KB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, jlink, stlink)
+PACKAGES: 
+ - framework-arduino-mbed @ 4.6.0 
+ - tool-dfuutil-arduino @ 1.11.0 
+ - tool-openocd @ 3.1200.7 (12.0) 
+ - tool-stm32flash @ 0.7.0 
+ - toolchain-gccarmnoneeabi @ 1.70201.0 (7.2.1)
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 41 compatible libraries
+Scanning dependencies...
+No dependencies
+Building in release mode
+Checking size .pio\build\giga_dc_motor\firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [=         ]   8.7% (used 45536 bytes from 523624 bytes)
+Flash: [=         ]  12.4% (used 97464 bytes from 786432 bytes)
+Configuring upload protocol...
+AVAILABLE: cmsis-dap, dfu, jlink, mbed, stlink
+CURRENT: upload_protocol = dfu
+Looking for upload port...
+Using manually specified: COM11
+Forcing reset using 1200bps open/close on port COM11
+Waiting for the new upload port...
+Error: Couldn't find a board on the selected port. Check that you have the correct port selected. If it is correct, try pressing the board's reset button after initiating the upload.
+*** [upload] Explicit exit, status 1
+========================= [FAILED] Took 28.58 seconds =========================

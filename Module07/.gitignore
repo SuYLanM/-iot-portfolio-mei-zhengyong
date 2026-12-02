@@ -1,0 +1,33 @@
+# Keep local originals; exclude caches and temporary review material from Git.
+.local-review/
+**/tmp/
+**/.pio/
+**/.vscode/
+**/__pycache__/
+**/compile_commands.json
+
+# Root *.log rule must not hide the actual motor experiment evidence.
+!task1-dc-motor/logs/*.log
+!task1-dc-motor/records/*.log
+
+# Local machine identifiers, absolute paths and installer/housekeeping records.
+task1-dc-motor/records/*preservation*.json
+task1-dc-motor/records/preservation*.txt
+task1-dc-motor/records/device-*.json
+task1-dc-motor/records/dc-motor-start01-evidence.json
+task1-dc-motor/records/running-current-upload-result.json
+task1-dc-motor/records/dfu-repair-and-upload-result.txt
+task1-dc-motor/records/upload-failure-diagnosis.txt
+task1-dc-motor/records/build*.txt
+task1-dc-motor/records/install-*.txt
+task1-dc-motor/records/giga-driver-*.txt
+
+# Earlier ESP32/TB6612/L298 preparation is unrelated to the final classroom rig.
+task1-dc-motor/backups/esp32-preparation/
+task1-dc-motor/DRIVER_COMPARISON.md
+task1-dc-motor/EXPERIMENT_PLAN.md
+task1-dc-motor/reference/didacta/products.html
+
+# Retain vendor PDF downloads locally; publish links rather than whole catalogs.
+task1-dc-motor/reference/*.pdf
+task1-dc-motor/reference/didacta/*.pdf

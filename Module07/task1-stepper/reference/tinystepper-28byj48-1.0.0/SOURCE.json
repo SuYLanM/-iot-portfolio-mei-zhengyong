@@ -1,0 +1,14 @@
+{
+  "library": "stan-reifel/TinyStepper_28BYJ_48",
+  "version": "1.0.0",
+  "bundled_example": "examples/Example1_BasicStepper/Example1_BasicStepper.ino",
+  "upstream_url": "https://github.com/Stan-Reifel/TinyStepper_28BYJ_48/blob/master/examples/Example1_BasicStepper/Example1_BasicStepper.ino",
+  "original_sha256": "3cd4558e56b477e2199bbf8197cee7272b34df7ccbade5376c9acd9f89e06b1b",
+  "adaptations": [
+    "Added Arduino.h and compile-only notice",
+    "MOTOR_IN1..4_PIN assigned tentative GPIO18,19,21,22"
+  ],
+  "setup_and_loop_unchanged": true,
+  "hardware_driver_requirement": "ULN2003; actual green board unconfirmed",
+  "upload_authorized": false
+}

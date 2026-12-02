@@ -1,0 +1,5 @@
+Mode: Running Current preparation; GIGA M7; M1=D16/D17
+Stop: M1 D16=LOW D17=LOW; PWM=0%; Await SET and START; no automatic motor operation
+SET FWD|REV 25|50|75|100 selects only. START runs one setting.
+Limit=3000ms; gap>=2000ms; STOP+newline or ! aborts.
+Verify meter range/fuse and motor/supply ratings before measurement.

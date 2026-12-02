@@ -1,0 +1,3 @@
+Await START followed by newline; STOP aborts
+Limits: each motion<=1000ms; stop gap=2000ms; total<=20000ms
+Forward/Reverse are commanded polarities; actual direction/speed unmeasured.

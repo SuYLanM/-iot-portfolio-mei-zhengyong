@@ -1,0 +1,17 @@
+Await START followed by newline; STOP aborts
+Limits: each motion<=1000ms; stop gap=2000ms; total<=20000ms
+Forward/Reverse are commanded polarities; actual direction/speed unmeasured.
+Command: Forward; Channel=M1; A=D16; B=D17; PWM=25%; software PWM=500Hz; duration<=1000ms
+Stop: M1 D16=LOW D17=LOW; PWM=0%; waiting 2000ms before next motion
+Command: Reverse; Channel=M1; A=D16; B=D17; PWM=25%; software PWM=500Hz; duration<=1000ms
+Stop: M1 D16=LOW D17=LOW; PWM=0%; waiting 2000ms before next motion
+Command: PWM Forward; Channel=M1; A=D16; B=D17; PWM=25%; software PWM=500Hz; duration<=1000ms
+Stop: M1 D16=LOW D17=LOW; PWM=0%; waiting 2000ms before next motion
+Command: PWM Forward; Channel=M1; A=D16; B=D17; PWM=50%; software PWM=500Hz; duration<=1000ms
+Stop: M1 D16=LOW D17=LOW; PWM=0%; waiting 2000ms before next motion
+Command: PWM Forward; Channel=M1; A=D16; B=D17; PWM=75%; software PWM=500Hz; duration<=1000ms
+Stop: M1 D16=LOW D17=LOW; PWM=0%; waiting 2000ms before next motion
+Command: PWM Forward; Channel=M1; A=D16; B=D17; PWM=100%; software PWM=500Hz; duration<=1000ms
+Stop: M1 D16=LOW D17=LOW; PWM=0%; command sequence completed; motion not measured
+Test ended; no automatic repeat. START cannot restart this run.
+START ignored: busy or single run already ended.

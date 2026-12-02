@@ -1,0 +1,18 @@
+{
+  "port": "COM3",
+  "baud": 115200,
+  "upload_result": "SUCCESS; all written segments hash verified",
+  "mode_received": "Mode: Half-step (alternating one/two-phase-on)",
+  "commanded_steps_received": "Commanded steps: 4096",
+  "expected_rotation_received": "Expected rotation: 360.000000 deg (calculated, not measured)",
+  "parameter_status": "4096 steps and calculated 360 degrees are nominal, not calibrated",
+  "movement_completed_line_captured": false,
+  "corrupted_lines_received": [
+    "����������������������������������������������������������������ence finished; angle not measured)"
+  ],
+  "waiting_line_received": "Outputs disabled; waiting for observation. Reset repeats the test.",
+  "actual_rotation_degrees": null,
+  "automatic_repeat_or_extra_reset": false,
+  "raw_log_sha256": "4c7acfb7a4bb1ce1e0b51fe874e9857eaf26647e5c3c570ca9078b1f8f7eab7d",
+  "note": "Completion-line prefix was corrupted in serial reception. No line was reconstructed from source. Outputs-disabled waiting message was received."
+}

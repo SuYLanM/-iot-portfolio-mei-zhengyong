@@ -1,0 +1,7 @@
+Mode: Holding test, FULL4WIRE (two-phase-on)
+Commanded steps: 32 (short move; angle not calibrated)
+Limits: Holding <= 3000 ms; total energized <= 8000 ms
+Outputs: OFF; AwaitArm
+Before ARM: verify continuous excitation rating, 5V supply,
+current limiting and motor/driver rated current. No stall test.
+Only after those checks, send ARM followed by newline once.

@@ -1,0 +1,122 @@
+{
+  "review_date": "2026-12-02",
+  "official_task_url": "https://github.com/iotempire/iotempire-teaching/blob/main/full-classes/hsbi-sensors-actuators-10d/modules/07-motors-and-motion-actuators.md",
+  "official_raw_document_sha256": "d15c1b971a83a0138c0bfe029093a9ec634acf40857274ed9859258d1aae7c8b",
+  "photos_and_screenshots": [
+    {
+      "path": "task1-dc-motor/records/dc-motor-start01-terminal.png",
+      "sha256": "58508c5bd3e25aaf54b8ea9c2f83603bcc26a697d6b62c2efbbbd784336ebb6a",
+      "origin": "Previously supplied student attachment; copied without image editing."
+    },
+    {
+      "path": "task1-servo/evidence/servo-sg90-label.jpg",
+      "sha256": "c3b1d596b4cea7e955b002ead7574d063d1259a525ba762e56498b920486c8a5",
+      "origin": "Previously supplied student attachment; copied without image editing."
+    },
+    {
+      "path": "task1-stepper/evidence/holding-completed-terminal.png",
+      "sha256": "436decfab4cb2427fd25cad5cd05f3585006fd9a56d9b1cd54c3cc0a72b3c76b",
+      "origin": "Previously supplied student attachment; copied without image editing."
+    },
+    {
+      "path": "task1-stepper/evidence/stepper-28byj48-label.jpg",
+      "sha256": "197533f4d7c2ff0ec7d9624d5cfda43b336040bc8af1c670c0469ab8cb8c68f3",
+      "origin": "Previously supplied student attachment; copied without image editing."
+    },
+    {
+      "path": "task1-dc-motor/evidence/task1-06-dc-meter-0p05a.jpg",
+      "sha256": "16a918278749a4ddeb40f8007b76aae7e6130da7ec0c14bd157ce81333af9e80",
+      "origin": "New student-supplied attachment; Task1 photos1-6, Task2 photo7."
+    },
+    {
+      "path": "task1-servo/evidence/task1-01-servo-voltage-4p67v.jpg",
+      "sha256": "fda7bfcfc121d836a87a35514ef97f2f3b4eca575af0c3a5a291217b839c86b4",
+      "origin": "New student-supplied attachment; Task1 photos1-6, Task2 photo7."
+    },
+    {
+      "path": "task1-servo/evidence/task1-02-servo-meter-4p3.jpg",
+      "sha256": "eb3ab606659d9997b2970c101ae16c792a9f5678a959d663ba18b72fd93827c7",
+      "origin": "New student-supplied attachment; Task1 photos1-6, Task2 photo7."
+    },
+    {
+      "path": "task1-servo/evidence/task1-03-servo-meter-4p2.jpg",
+      "sha256": "fddf172b616d6b29b8322af364bc372339b8225439eb40cf322ecb528355410e",
+      "origin": "New student-supplied attachment; Task1 photos1-6, Task2 photo7."
+    },
+    {
+      "path": "task1-servo/evidence/task1-04-servo-meter-4p5.jpg",
+      "sha256": "f51f61edc39607d7df11214b826cc0dc6227df8c8e4031c9011267a9e452208c",
+      "origin": "New student-supplied attachment; Task1 photos1-6, Task2 photo7."
+    },
+    {
+      "path": "task1-stepper/evidence/task1-05-stepper-driver-setup.jpg",
+      "sha256": "ad0c303f4ae8514cde471860c9d5d6847a40869277e42456bcbffd67fda2b8ef",
+      "origin": "New student-supplied attachment; Task1 photos1-6, Task2 photo7."
+    },
+    {
+      "path": "task2-distance-servo/evidence/task2-07-group-bench-setup.jpg",
+      "sha256": "9e56709b4c3446080b43ec502a75a921c57ba4c92575812cabc3da15b1e40eb5",
+      "origin": "New student-supplied attachment; Task1 photos1-6, Task2 photo7."
+    },
+    {
+      "path": "task2-distance-servo/reference/original/pictures/task2-hysteresis-far-to-near.png",
+      "sha256": "68374fa6b572d840cc54c14ea846bfd0545febbc6be52b8bd3bef312be009bc6",
+      "origin": "Attributed shared-group repository screenshot/photo"
+    },
+    {
+      "path": "task2-distance-servo/reference/original/pictures/task2-hysteresis-near-to-far.png",
+      "sha256": "4475a2915693b415da3ce6a35ff49ae501365d3197016764da7f1bceb4de30d7",
+      "origin": "Attributed shared-group repository screenshot/photo"
+    },
+    {
+      "path": "task2-distance-servo/reference/original/pictures/task2-interlock.png",
+      "sha256": "98df15f37b397f6ac6c16c29cb1d0a0cbc427866711c4f116696a5e37c45cf37",
+      "origin": "Attributed shared-group repository screenshot/photo"
+    },
+    {
+      "path": "task2-distance-servo/reference/original/pictures/task2-setup.jpg",
+      "sha256": "dc661fec6bb9d5f66459a4c2c479217ee5794592163d6079d43503f5b456c03d",
+      "origin": "Attributed shared-group repository screenshot/photo"
+    },
+    {
+      "path": "task2-distance-servo/reference/original/pictures/task2-threshold-comparison.png",
+      "sha256": "5d1e4f553025060a42f020b233c31ad3986e251806fd003442e17c9b0875708e",
+      "origin": "Attributed shared-group repository screenshot/photo"
+    }
+  ],
+  "raw_records": [
+    {
+      "path": "task1-stepper/records/full-step-360-20261202T102044Z.txt",
+      "sha256": "5c93110e9faf2f0d0252654d2f9107aab95283facd60b020992516740259fe16"
+    },
+    {
+      "path": "task1-stepper/records/half-step-360-20261202T102724Z.txt",
+      "sha256": "4c7acfb7a4bb1ce1e0b51fe874e9857eaf26647e5c3c570ca9078b1f8f7eab7d"
+    },
+    {
+      "path": "task1-stepper/records/holding-ready-20261202.txt",
+      "sha256": "f8f4af5d638fcfc6ffa9a2b70bcf148f4f8ae8ea0b0cff890e226ca522e7d38e"
+    },
+    {
+      "path": "task1-dc-motor/records/dc-motor-start01-com13-full.log",
+      "sha256": "8251f2b59b88643629bad260d8e4f36355df021f69520a235d2f39ec7ec1fa39"
+    },
+    {
+      "path": "task1-dc-motor/records/running-current-com13-full-20261202.log",
+      "sha256": "83e8b42719b631d59490cfff57ed54608bacc952aaf490ea00c79ebd87d6e316"
+    }
+  ],
+  "student_observations": {
+    "servo_current": "Approx. 4.3 mA; Pending verification; condition not identified",
+    "dc_motor": "Observed meter readings: 10–50mA; Forward PWM50%, 3s, UT131C DC10A; not steady-state/stall/verified startup peak",
+    "stepper_angles": "2048/4096 commands executed; actual360deg not verified",
+    "latest_general_feedback": "都符合预期"
+  },
+  "no_new_hardware_actions": true,
+  "shared_task2": {
+    "report": "task2-distance-servo/README.md",
+    "source_commit": "48695f05f5207673e02478e09bc8a6f75af3ced1",
+    "student_confirmed_shared_group_experiment": true,
+    "full_firmware_available": false
+  }
+}

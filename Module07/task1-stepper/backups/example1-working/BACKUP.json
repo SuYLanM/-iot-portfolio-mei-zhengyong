@@ -1,0 +1,8 @@
+{
+  "user_report": "Motor rotates normally and driver LEDs alternate",
+  "files": {
+    "src/main.cpp": "628e794270e7cdbc0076ab5be3f16188a272441f029a6379612d54b05500477d",
+    "platformio.ini": "9418a178a51cdd8c7cff7ecc08c02d94374505f42af4b9790b8658fcf2448c3e",
+    "README-before-mode-tests.txt": "5db97485136e149566847b039ace79348726f4148559c3966fe1f244aa9542f2"
+  }
+}

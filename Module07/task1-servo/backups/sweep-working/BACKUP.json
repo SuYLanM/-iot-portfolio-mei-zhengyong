@@ -1,0 +1,16 @@
+{
+  "status": "User reports successful physical left/right Sweep motion before this backup",
+  "files": {
+    "src/main.cpp": "e5a0ce861c39d5c8a6c08708e8b4c7d440a3653a1d6b7dddddf29e9f8042366e",
+    "platformio.ini": "da8c2d830a893020c5c1db6e75c794d96379de5dc345702c1bbe19334a243d30"
+  },
+  "settings": {
+    "library": "ESP32Servo 1.2.1",
+    "gpio": 18,
+    "frequency_hz": 50,
+    "pulse_us": [
+      1000,
+      2000
+    ]
+  }
+}

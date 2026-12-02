@@ -1,0 +1,8 @@
+Mode: Half-step (alternating one/two-phase-on)
+Commanded steps: 4096
+Expected rotation: 360.000000 deg (calculated, not measured)
+Rotor full steps/rev: 32.000000; Gear ratio: 64.00000000
+Geometry: UNVERIFIED NOMINAL VALUES - calibration trial only
+Starting one move in 3 seconds; no automatic repeat.
+����������������������������������������������������������������ence finished; angle not measured)
+Outputs disabled; waiting for observation. Reset repeats the test.

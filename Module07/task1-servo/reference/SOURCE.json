@@ -1,0 +1,12 @@
+{
+  "library": "madhephaestus/ESP32Servo",
+  "version": "1.2.1",
+  "bundled_example": "examples/Sweep/Sweep.ino",
+  "upstream_url": "https://github.com/madhephaestus/ESP32Servo/blob/1.2.1/examples/Sweep/Sweep.ino",
+  "original_sha256": "3fb7ce310106737b123eb1950af06174a500dc546b06282b14a5743542806823",
+  "adaptations": [
+    "Added Arduino.h for PlatformIO C++ source",
+    "Replaced board-variant pin selection with fixed GPIO18"
+  ],
+  "setup_and_loop_unchanged": true
+}

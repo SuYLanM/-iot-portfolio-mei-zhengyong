@@ -1,0 +1,12 @@
+{
+  "package": "waspinator/AccelStepper@1.64",
+  "upstream_documentation": "https://www.airspayce.com/mikem/arduino/AccelStepper/",
+  "example": "examples/Blocking/Blocking.pde",
+  "sha256": {
+    "AccelStepper.cpp": "d9b5155f0c0f642d8fb920d4f714923d284c78bb0725647708cc9d96df495afb",
+    "AccelStepper.h": "c79899c5be4d7ac9b86e1527807afce9bddb0db5a5693f65c026ccfb9e4d21ad",
+    "Blocking.pde": "37d4ce8649319cb8361fd5442642b16ceb717b3013543bed31df09838ddad30e",
+    "library.properties": "8b207f4d32f85428c633d6e96f652217a0acb9a44070d750d9720880b6cbb925",
+    "LICENSE": "2049b397b6ec820f887eb983e8c13c6cfbfca97df76b69683cfa8829d37a7220"
+  }
+}

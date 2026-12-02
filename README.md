@@ -52,6 +52,10 @@ This board does not break out GPIO 16, so the module's default pin is replaced b
 
 [Module 06 study log](Module06/README.md) links to [Task 1 — First light and power ceiling](Module06/task1-panel/README.md), [Task 2 — Breathe and listen](Module06/task2-breathe/README.md), and the [Task 3 runner game](Module06/task3-play/README.md). Task 1/2 contain attributed LudwigMo reference firmware, measurements, photographs and video, with [source records and license](Module06/partner-reference/README.md); own Task 1/2 measurements and audio/tilt tests remain pending. The own Task 3 projects compiled and flashed successfully, with two hardware photographs, an 8.7-second gameplay video and a 48/255 brightness cap. A longer 30-second jump/reset demonstration remains pending.
 
+## Module 07 — Motors and Sensor-Controlled Motion
+
+[Module 07 report](Module07/README.md) combines the [Task 1 motor bench](Module07/TASK1_CHECKLIST.md), [English Study Log](Module07/study-log.md), and [Task 2 distance-controlled servo](Module07/task2-distance-servo/README.md). Task 1 preserves working source, raw logs, qualified current observations and remaining gaps. Task 2 records the student-confirmed shared-group ToF/hysteresis/interlock experiment with attributed screenshots; its complete firmware is missing from the reference repository. [Seven classroom photographs](Module07/PHOTO_REPORT.md) are assigned to their tasks and captioned without turning provisional displays into verified currents.
+
 ## Pre-study and Preparation
 
 - [Module 0 pre-study](00-pre-study.md): original notes, datasheet study, project idea and Wokwi evidence; retained as submitted.
