@@ -1,0 +1,91 @@
+{
+  "repository": "LudwigMo/sensorik-aktorik-portfolio",
+  "commit": "0da3b143245a9409b749f2080688e6da8883d32f",
+  "imported_on": "2026-12-02",
+  "files": [
+    {
+      "source": "Module06/codes/Task1/platformio.ini",
+      "local": "task1-panel/panel-esp32/platformio.ini",
+      "source_url": "https://github.com/LudwigMo/sensorik-aktorik-portfolio/blob/0da3b143245a9409b749f2080688e6da8883d32f/Module06/codes/Task1/platformio.ini",
+      "git_blob_sha1": "53254367f5f654947530f91021e26ba07112e2df",
+      "sha256": "e4d5bf0fc50d4ff0ebead10f4cb59f4d7597e862433043ddbac2094c2ebaa45d"
+    },
+    {
+      "source": "Module06/codes/Task1/src/main.cpp",
+      "local": "task1-panel/panel-esp32/src/main.cpp",
+      "source_url": "https://github.com/LudwigMo/sensorik-aktorik-portfolio/blob/0da3b143245a9409b749f2080688e6da8883d32f/Module06/codes/Task1/src/main.cpp",
+      "git_blob_sha1": "773f5b2ecd142c8f630a8aad7161ecc51d72b0f3",
+      "sha256": "53360647b47189dcdabbdc92fac27d258a4dcf85887b1442df0b911ef959580f"
+    },
+    {
+      "source": "Module06/pictures/task1-wiring.jpg",
+      "local": "task1-panel/assets/partner-wiring.jpg",
+      "source_url": "https://github.com/LudwigMo/sensorik-aktorik-portfolio/blob/0da3b143245a9409b749f2080688e6da8883d32f/Module06/pictures/task1-wiring.jpg",
+      "git_blob_sha1": "542816d627ac30998f576cf8b76ba58d5b245bc4",
+      "sha256": "3ff3a8a79d63a58fe22964c57c1bb219cb36db14be78e11f5b8a179c75daa1fe"
+    },
+    {
+      "source": "Module06/pictures/task1-test-pattern.jpg",
+      "local": "task1-panel/assets/partner-test-pattern.jpg",
+      "source_url": "https://github.com/LudwigMo/sensorik-aktorik-portfolio/blob/0da3b143245a9409b749f2080688e6da8883d32f/Module06/pictures/task1-test-pattern.jpg",
+      "git_blob_sha1": "fbeb4ecdcae1576c6960a1b3f16086ce0520f9d8",
+      "sha256": "c2874594ddf27652eaa3b6288514fa9b5dfdcb5b375ed8fe53b853aa859686c6"
+    },
+    {
+      "source": "Module06/pictures/task1-voltage-25.jpg",
+      "local": "task1-panel/assets/partner-voltage-25.jpg",
+      "source_url": "https://github.com/LudwigMo/sensorik-aktorik-portfolio/blob/0da3b143245a9409b749f2080688e6da8883d32f/Module06/pictures/task1-voltage-25.jpg",
+      "git_blob_sha1": "cad543a42f439aadda2e8a3cbd26e9e5ea7ca663",
+      "sha256": "435c50059d1840cc7fc3fe6e4cba78b779e2288c61ddde0bfec540aad8b1dbf7"
+    },
+    {
+      "source": "Module06/codes/task2-breathe/panel/platformio.ini",
+      "local": "task2-breathe/panel-esp32/platformio.ini",
+      "source_url": "https://github.com/LudwigMo/sensorik-aktorik-portfolio/blob/0da3b143245a9409b749f2080688e6da8883d32f/Module06/codes/task2-breathe/panel/platformio.ini",
+      "git_blob_sha1": "53254367f5f654947530f91021e26ba07112e2df",
+      "sha256": "e4d5bf0fc50d4ff0ebead10f4cb59f4d7597e862433043ddbac2094c2ebaa45d"
+    },
+    {
+      "source": "Module06/codes/task2-breathe/panel/src/main.cpp",
+      "local": "task2-breathe/panel-esp32/src/main.cpp",
+      "source_url": "https://github.com/LudwigMo/sensorik-aktorik-portfolio/blob/0da3b143245a9409b749f2080688e6da8883d32f/Module06/codes/task2-breathe/panel/src/main.cpp",
+      "git_blob_sha1": "f6f39d0f05cfffd4577f9eb40624ce5b201108d4",
+      "sha256": "0d00853de2e0eebd78df2352e5cfa312196606ca64e7a70530445b3fa9147232"
+    },
+    {
+      "source": "Module06/codes/task2-breathe/stick/platformio.ini",
+      "local": "task2-breathe/stick-s3/platformio.ini",
+      "source_url": "https://github.com/LudwigMo/sensorik-aktorik-portfolio/blob/0da3b143245a9409b749f2080688e6da8883d32f/Module06/codes/task2-breathe/stick/platformio.ini",
+      "git_blob_sha1": "adadfc3f6f6bc243125e1e302edbdcacbfc0cf21",
+      "sha256": "f083964874c652dc7a6caef9f2e422d2f1c9f6c2f78b2a5199e2042ae7a065dc"
+    },
+    {
+      "source": "Module06/codes/task2-breathe/stick/src/main.cpp",
+      "local": "task2-breathe/stick-s3/src/main.cpp",
+      "source_url": "https://github.com/LudwigMo/sensorik-aktorik-portfolio/blob/0da3b143245a9409b749f2080688e6da8883d32f/Module06/codes/task2-breathe/stick/src/main.cpp",
+      "git_blob_sha1": "c4c03849801fb2ab128f7f9123ef0fbbabf382f2",
+      "sha256": "e0a2962b3b93bf8fe4384ae78a5d49c6e8f7066a6399ef06fd28c502049f1fbe"
+    },
+    {
+      "source": "Module06/pictures/task2-breathe-and-listen.mp4",
+      "local": "task2-breathe/assets/partner-breathe-and-listen.mp4",
+      "source_url": "https://github.com/LudwigMo/sensorik-aktorik-portfolio/blob/0da3b143245a9409b749f2080688e6da8883d32f/Module06/pictures/task2-breathe-and-listen.mp4",
+      "git_blob_sha1": "b8744cdb0b5821a4f1659db2cc059d76095de028",
+      "sha256": "db233b0a7cfe6704de3a03d3b1d5a11d5500d5d1e2c075c53b6f8741aca82203"
+    },
+    {
+      "source": "LICENSE",
+      "local": "partner-reference/LICENSE",
+      "source_url": "https://github.com/LudwigMo/sensorik-aktorik-portfolio/blob/0da3b143245a9409b749f2080688e6da8883d32f/LICENSE",
+      "git_blob_sha1": "9472893c89e6960252490b982e0c9f0976547f0d",
+      "sha256": "c76600b5f5ba8afe1e85b86d8404cbd3739f62c2896f25832fe938254f5b7d2c"
+    },
+    {
+      "source": "Module06/codes/task2-breathe/README.md",
+      "local": "partner-reference/original-task2-readme.txt",
+      "source_url": "https://github.com/LudwigMo/sensorik-aktorik-portfolio/blob/0da3b143245a9409b749f2080688e6da8883d32f/Module06/codes/task2-breathe/README.md",
+      "git_blob_sha1": "702c52af12eb1f0285787bba173ea2345cedd43a",
+      "sha256": "2b2e9d3eb400cabb3973cbd855b69435a6240c7bae88bb5e2f134c872ad25b13"
+    }
+  ]
+}

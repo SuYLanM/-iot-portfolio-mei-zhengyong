@@ -1,0 +1,76 @@
+# Original partner report — Task 1 and Task 2
+
+Source: https://github.com/LudwigMo/sensorik-aktorik-portfolio/blob/0da3b143245a9409b749f2080688e6da8883d32f/Module06/README.md
+
+The first-person wording below belongs to LudwigMo and describes the partner setup. Original relative links are retained; use the local task READMEs for working local links. See LICENSE.
+
+## Task 1: First Light and the Power Ceiling
+
+**Proves:** [LG1](#lg1-hub75-panel-control), [LG2](#lg2-current-measurement-and-power-budgeting), [LG3](#lg3-row-scanning-and-refresh)
+
+We connected the ESP32 MiniKit to the HUB75 panel using the worksheet's View B pin mapping. We powered the panel from a separate 5 V, 4 A supply and shared ground with the ESP32. We used PlatformIO and the ESP32-HUB75-MatrixPanel-DMA library.
+
+We displayed red, green, blue, and white blocks in the four corners, with a white border and a diagonal line. Initially, the left border appeared beside the right border. We verified the offset using separate red and green lines at `x = 0` and `x = 31`, then set `mxconfig.clkphase = false`. After checking the edge columns again, we restored the white border.
+
+**Result:** We observed one white border on each side, the four colours in their intended corners, and a continuous diagonal.
+
+### Power Measurements
+
+We set every pixel to white and tested four brightness settings. We measured the panel's supply current in series and measured voltage across the panel's power input. We estimated input power using `P = U × I`.
+
+| **Brightness setting** | **Panel voltage** | **Panel current** | **Estimated input power** |
+|---|---:|---:|---:|
+| 25% (`64/255`) | 4.97 V | 0.36 A | 1.79 W |
+| 50% (`128/255`) | 5.06 V | 0.66 A | 3.34 W |
+| 75% (`191/255`) | 5.02 V | 0.91 A | 4.57 W |
+| 100% (`255/255`) | 4.92 V | 1.25 A | 6.15 W |
+
+At 100%, the panel drew 1.25 A, leaving 2.75 A of margin relative to the supply's 4 A rating. We observed stable full-white output at all four tested brightness settings. We selected 100% (`255/255`) as the highest stable brightness for our setup.
+
+At `191/255`, we also measured 0.05 A for black, 0.50 A for red, 0.31 A for green, and 0.20 A for blue. After subtracting the black-screen current from each primary-colour reading, the three increases added up to 0.86 A. This matched the increase from black to white at the reported measurement resolution.
+
+### Signal-Disconnection Tests
+
+We displayed the same fixed pattern, disconnected one signal at a time, and reconnected it before moving to the next signal.
+
+| **Signal** | **ESP32 pin** | **Observed result** |
+|---|---|---|
+| `R1` | GPIO25 | The upper-left red block went dark. White in the upper half turned cyan. |
+| `R2` | GPIO14 (`TMS`) | The lower-right white block, border, and diagonal turned cyan in the lower half. |
+| `A` | GPIO23 | The corner blocks showed alternating horizontal bands, and the diagonal broke into segments. |
+| `CLK` | GPIO16 | The test pattern disappeared, and the panel appeared uniformly white. |
+| `LAT` | GPIO4 | The upper red and green blocks disappeared. The lower blue and white blocks stretched vertically. |
+| `OE` | GPIO15 (`TDO`) | The upper red and green blocks stretched downward, the lower corner blocks disappeared, and a white vertical line appeared. |
+
+### How the Panel Scans
+
+We use `CLK` to shift in RGB data, `LAT` to latch it, `A`–`D` to select a row group, and `OE` to control when the LEDs emit light. In 1/16 scanning, the controller cycles through 16 addresses. Each address selects two rows at once, one in each half of the panel. The refresh rate describes how often the complete image is redrawn. A phone camera can capture different parts of the scan at different times, so a steady-looking image can show bands or flicker in a recording. The `R1` and `R2` tests showed that the two halves receive separate red data.
+
+**References**
+
+- [ESP32-HUB75-MatrixPanel-DMA library](https://github.com/mrcodetastic/ESP32-HUB75-MatrixPanel-DMA)
+- [Adafruit RGB LED Matrix Guide](https://learn.adafruit.com/32x16-32x32-rgb-led-matrix)
+
+**Portfolio evidence:**
+
+- [PlatformIO project](./codes/Task1/)
+- [Panel wiring photo](./pictures/task1-wiring.jpg)
+- [Fixed test pattern after the clock-phase correction](./pictures/task1-test-pattern.jpg)
+- [Voltage measurement at 25% brightness](./pictures/task1-voltage-25.jpg)
+
+## Task 2: Breathe and Listen
+**Proves:** [LG4](#lg4-non-blocking-animation-and-sensor-input), [LG5](#lg5-controller-architecture-and-communication)
+
+We used two ESP32 boards. The M5Stick-S3 sampled sound with its microphone and read tilt from its IMU. The ESP32 MiniKit refreshed the HUB75 panel and ran the breathing animation using `millis()`.
+
+We connected the Stick's `G1` (TX) to the MiniKit's `IO32` (RX) and shared ground. The Stick sent newline-terminated UART messages at 115200 baud. We mapped the microphone's RMS amplitude to `L 0–100` using a noise threshold and automatic gain control. We mapped X-axis acceleration to `H 0–255` for the panel's hue.
+
+**Result:** The panel continued breathing in quiet conditions. When we tapped the table, it briefly became brighter and then returned to the breathing rhythm. We also verified on the Stick's serial monitor that `H` changed as we tilted the device.
+
+**Portfolio evidence:**
+
+- [Task 2 demonstration video](./pictures/task2-breathe-and-listen.mp4)
+- [Task 2 README and firmware](./codes/task2-breathe/README.md)
+- [Panel firmware](./codes/task2-breathe/panel/)
+- [Stick firmware](./codes/task2-breathe/stick/)
+

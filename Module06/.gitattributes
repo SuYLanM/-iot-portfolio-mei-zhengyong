@@ -1,0 +1,13 @@
+# Preserve exact upstream bytes for the attributed source snapshot.
+task1-panel/panel-esp32/platformio.ini -text
+task1-panel/panel-esp32/src/main.cpp -text
+task1-panel/assets/partner-wiring.jpg -text
+task1-panel/assets/partner-test-pattern.jpg -text
+task1-panel/assets/partner-voltage-25.jpg -text
+task2-breathe/panel-esp32/platformio.ini -text
+task2-breathe/panel-esp32/src/main.cpp -text
+task2-breathe/stick-s3/platformio.ini -text
+task2-breathe/stick-s3/src/main.cpp -text
+task2-breathe/assets/partner-breathe-and-listen.mp4 -text
+partner-reference/LICENSE -text
+partner-reference/original-task2-readme.txt -text
