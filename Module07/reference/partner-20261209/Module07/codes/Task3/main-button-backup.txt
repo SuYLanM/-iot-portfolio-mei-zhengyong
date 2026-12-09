@@ -1,0 +1,50 @@
+#include <Arduino.h>
+
+constexpr int BUTTON_PIN = 19;
+constexpr int RELAY_PIN = 23;
+
+constexpr unsigned long DEBOUNCE_MS = 30;
+constexpr unsigned long TEST_PULSE_MS = 500;
+constexpr unsigned long TEST_COOLDOWN_MS = 5000;
+
+void waitForButtonRelease() {
+    do {
+        while (digitalRead(BUTTON_PIN) == LOW) {
+            delay(10);
+        }
+        delay(DEBOUNCE_MS);
+    } while (digitalRead(BUTTON_PIN) == LOW);
+}
+
+void setup() {
+    pinMode(RELAY_PIN, OUTPUT);
+    digitalWrite(RELAY_PIN, LOW);
+    pinMode(BUTTON_PIN, INPUT_PULLUP);
+    Serial.begin(115200);
+
+    waitForButtonRelease();
+    Serial.println("Ready");
+}
+
+void loop() {
+    if (digitalRead(BUTTON_PIN) == HIGH) {
+        delay(5);
+        return;
+    }
+
+    delay(DEBOUNCE_MS);
+    if (digitalRead(BUTTON_PIN) == HIGH) {
+        return;
+    }
+
+    Serial.println("Relay ON");
+    digitalWrite(RELAY_PIN, HIGH);
+    delay(TEST_PULSE_MS);
+    digitalWrite(RELAY_PIN, LOW);
+
+    Serial.println("Relay OFF | Cooldown started");
+    delay(TEST_COOLDOWN_MS);
+
+    waitForButtonRelease();
+    Serial.println("Ready");
+}

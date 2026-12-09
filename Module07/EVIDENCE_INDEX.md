@@ -39,4 +39,34 @@ Raw source and logs are retained unchanged. Student observations are explicitly 
 
 [Captioned photo report](PHOTO_REPORT.md) preserves the supplied order:1–6 Task 1,7 Task 2. Photos show Servo voltage/mA displays, Stepper wiring, a DC 50 mA display, and the Task 2 bench. Meter photographs do not change Pending verification/Not measured classifications.
 
-[Task 2 report](task2-distance-servo/README.md) attributes the student-confirmed joint experiment to the linked LudwigMo report. Its immutable source snapshot, MIT notice, four original serial screenshots and setup photo are preserved under `task2-distance-servo/reference/`. No complete firmware was available; screenshot fragments are not reconstructed as a claimed original program.
+[Task 2 report](task2-distance-servo/README.md) attributes the student-confirmed joint experiment to the linked LudwigMo report. Its immutable source snapshot, MIT notice, four original serial screenshots and setup photo are preserved under `task2-distance-servo/reference/`. At the original import no complete firmware was available. The 2026-12-09 snapshot now supplies the original complete project; no screenshot fragments were reconstructed.
+
+## 2026-12-09 shared-group synchronization
+
+The student confirmed that Tasks 3 and 4, as well as Task 2, are the same group's
+experiments. The [immutable snapshot](reference/partner-20261209/README.md) includes
+27 verified Module07 files, the source report, original firmware/configurations,
+Task 3 terminal images and videos, and Task 4 setup/browser images. Attribution
+and the repository MIT notice are retained; raw source assets are unaltered.
+
+- [Recovered Task 2 firmware](task2-distance-servo/group-project/src/main.cpp) and
+  [configuration](task2-distance-servo/group-project/platformio.ini): supersede
+  the earlier *availability* gap, while preserving the previous snapshot.
+- [Task 3 report](task3-drawer-lock/README.md), [group source](task3-drawer-lock/reference/group-project/src/main.cpp)
+  and [group configuration](task3-drawer-lock/reference/group-project/platformio.ini):
+  500 ms pulse, 5 s cooldown, approx. 0.37 A display and post-pulse temperatures.
+  The 30/60 s screenshots do not prove continuous 30/60 s energization.
+- [Local commissioning source](task3-drawer-lock/src/main.cpp), [notes](task3-drawer-lock/COMMISSIONING.md)
+  and [original fault result](task3-drawer-lock/records/RESULT.md): GPIO18/GPIO23,
+  zero detected sensors, INVALID temperature, actuation disabled. These are a
+  different version and do not become successful by importing the group results.
+- [Task 4 report](task4-wireless-temperature/README.md), [source](task4-wireless-temperature/src/main.cpp)
+  and [configuration](task4-wireless-temperature/platformio.ini): 27.62 C on the
+  phone, sample 26; connection loss with sample 33; recovery at sample 90.
+- [Whole-module checklist](MODULE07_CHECKLIST.md): Task 3 thermal-limit gaps and
+  Task 1 measurement gaps are explicit; optional MQTT/ESP-NOW work is separate.
+
+Videos are linked in the reports; still photos and screenshots are embedded with
+captions. Imported terminal/browser images are evidence excerpts, not newly
+captured full raw logs. No simulated measurements, new compilation, upload,
+actuation or GitHub publication were performed in this synchronization.

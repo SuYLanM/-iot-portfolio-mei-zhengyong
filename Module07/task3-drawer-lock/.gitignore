@@ -1,0 +1,7 @@
+.pio/
+.vscode/
+__pycache__/
+
+# Local build/upload records include workstation paths or device identifiers.
+records/build*.txt
+records/upload*.txt

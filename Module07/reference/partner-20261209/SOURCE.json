@@ -1,0 +1,175 @@
+{
+  "repository": "LudwigMo/sensorik-aktorik-portfolio",
+  "commit": "61763bc5fb352154a276966c2bbf7793430fc9d9",
+  "retrieved_on": "2026-12-09",
+  "files": [
+    {
+      "path": "Module07/README.md",
+      "git_blob_sha": "5a6c42606c9e8e39485443c5c9f60cb0623ff0a6",
+      "size": 12246,
+      "sha256": "82d21bf33808569b33bdab2d8dc60ecb0e13ccf6cc17a498c510a5ef5443213b"
+    },
+    {
+      "path": "Module07/codes/README.md",
+      "git_blob_sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "size": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "Module07/codes/Task2/platformio.ini",
+      "git_blob_sha": "210e923fe53510de421ba13ada4114c5c74adab9",
+      "size": 196,
+      "sha256": "7b5c811830bedb518486b4f84ed5190c6393568204971cfc726cbd68a9a9dead"
+    },
+    {
+      "path": "Module07/codes/Task2/src/main.cpp",
+      "git_blob_sha": "cb1a28cf55d586822c9d2fc38efe275daef1d676",
+      "size": 1930,
+      "sha256": "9be5bfb900f43eba3a8670c53e0e9ac839c39f8ff3225d430824e5e57ce31066"
+    },
+    {
+      "path": "Module07/codes/Task3/main-button-backup.txt",
+      "git_blob_sha": "b28193501c426e6e3934971782a4ecec504249b3",
+      "size": 1131,
+      "sha256": "bc99d92afdaac7608f9c3b071d4ecd1053cf8a8dbc826b93df74fdbb5138976d"
+    },
+    {
+      "path": "Module07/codes/Task3/platformio.ini",
+      "git_blob_sha": "35ee417dcc32d142795c74dbc2a242f0e1c830bb",
+      "size": 200,
+      "sha256": "7b7d8f25dd5ebab19675d55aba262caf600285fed7df44e83ea8e11584c629ba"
+    },
+    {
+      "path": "Module07/codes/Task3/src/main.cpp",
+      "git_blob_sha": "da02d4bfc4a283fa34537636308a0f5938783af1",
+      "size": 3343,
+      "sha256": "3f115653cfb66a391be92e3b49df2db32f18785905912c55d2d15ea0e291a9d5"
+    },
+    {
+      "path": "Module07/codes/Task4/platformio.ini",
+      "git_blob_sha": "44f048f5d4d180d13cd11428d78ce4bc3cb8124d",
+      "size": 217,
+      "sha256": "56eabe25ecd695485ca3c85760ab136f6a4b0f749cb86aa8f2c23b63841762e8"
+    },
+    {
+      "path": "Module07/codes/Task4/src/main.cpp",
+      "git_blob_sha": "f89ba6302e6099ada6d7da603372bbfac308faa4",
+      "size": 3216,
+      "sha256": "dfc73f84cc79b632d71ad1d40e0000276f1c0465ae142faff4f3c1eeb0977cbb"
+    },
+    {
+      "path": "Module07/pictures/task2-hysteresis-far-to-near.png",
+      "git_blob_sha": "508dc96a72340b1fe03bea0ad4f10a05e4b52ed4",
+      "size": 213972,
+      "sha256": "68374fa6b572d840cc54c14ea846bfd0545febbc6be52b8bd3bef312be009bc6"
+    },
+    {
+      "path": "Module07/pictures/task2-hysteresis-near-to-far.png",
+      "git_blob_sha": "ed3d927af6667272c2ae5c4349c70e06e7b7b09a",
+      "size": 214236,
+      "sha256": "4475a2915693b415da3ce6a35ff49ae501365d3197016764da7f1bceb4de30d7"
+    },
+    {
+      "path": "Module07/pictures/task2-interlock.png",
+      "git_blob_sha": "dc1930d3268d8c2977a3417ef974b2c65b76df9c",
+      "size": 323189,
+      "sha256": "98df15f37b397f6ac6c16c29cb1d0a0cbc427866711c4f116696a5e37c45cf37"
+    },
+    {
+      "path": "Module07/pictures/task2-setup.jpg",
+      "git_blob_sha": "0a2effc8e7751d9ad0dcdd0fa194961215ee7484",
+      "size": 260174,
+      "sha256": "dc661fec6bb9d5f66459a4c2c479217ee5794592163d6079d43503f5b456c03d"
+    },
+    {
+      "path": "Module07/pictures/task2-threshold-comparison.png",
+      "git_blob_sha": "27cd604d85b51adb674ac63835eb949eb57c9577",
+      "size": 245834,
+      "sha256": "5d1e4f553025060a42f020b233c31ad3986e251806fd003442e17c9b0875708e"
+    },
+    {
+      "path": "Module07/pictures/task3-control-test.png",
+      "git_blob_sha": "f2895b775fa8490d1802f844659de6d4b83d2273",
+      "size": 265290,
+      "sha256": "7bec8f6cd240deb81c2712d6538553d3c5120b92a508432ab7e69e013734230d"
+    },
+    {
+      "path": "Module07/pictures/task3-current-measurement.mp4",
+      "git_blob_sha": "abd6726bac3d342576f025906ccce7d7cbf789e1",
+      "size": 795643,
+      "sha256": "fcc952945de1513b57218df5f57b4fd986dff9c98fbf2d70e032aaf4cff21079"
+    },
+    {
+      "path": "Module07/pictures/task3-lock-demo.mp4",
+      "git_blob_sha": "371807424d9e1f341822bb07bc1b4803d1d1a330",
+      "size": 2215694,
+      "sha256": "ef15d07f9acdc3c3ad32269d90627c1a1c22ed0de58cc34e283daa400fae8a69"
+    },
+    {
+      "path": "Module07/pictures/task3-setup.jpg",
+      "git_blob_sha": "83797e5968a8346dc71d6fbb36c9d8ab01a35cbd",
+      "size": 477218,
+      "sha256": "2685fd8486424ba6dd8a6acef72c327d0a0ab856f1816b5004912dd68ecc7602"
+    },
+    {
+      "path": "Module07/pictures/task3-temperature-120s.png",
+      "git_blob_sha": "01c0fca474aa3be669c156b69612708f1714405f",
+      "size": 254940,
+      "sha256": "d51ae27bc5359e03faa43432865258da1335fb8759dac6c48119605b124c7c7a"
+    },
+    {
+      "path": "Module07/pictures/task3-temperature-30s.png",
+      "git_blob_sha": "0473ab55daa0568a96f1f3b28379d20cae380317",
+      "size": 257166,
+      "sha256": "f99e86a60e5ba022c20beb53f615a02043245e23d84e14322f33dae616a7ce7f"
+    },
+    {
+      "path": "Module07/pictures/task3-temperature-60s.png",
+      "git_blob_sha": "1495d494a022b53cc39aaa239760405875433066",
+      "size": 265044,
+      "sha256": "8bbbe5afd8b8ee535a6ebd003b4e7a43a0ea7f6aba4b74325ba45a0e0b7d93be"
+    },
+    {
+      "path": "Module07/pictures/task3-temperature-begin.png",
+      "git_blob_sha": "c4f9137cb40f7f6c4e92031b5b82b5e3c001b959",
+      "size": 250490,
+      "sha256": "d261858192adb2973130a37f9e897cabde64bde6d0a626c265c377cc1f96762d"
+    },
+    {
+      "path": "Module07/pictures/task4-hardware-setup.jpg",
+      "git_blob_sha": "79006e2fdac742d8e4f719363ac211975e5a5e87",
+      "size": 582371,
+      "sha256": "f340fec4d2aea4e83bb87ab5808b8a4f3710005807af1a7efb6d63229b1f9866"
+    },
+    {
+      "path": "Module07/pictures/task4-sensor-unavailable.jpg",
+      "git_blob_sha": "c0fb65a278e288f6f2fa0406d60a1cfbcb7984e8",
+      "size": 106277,
+      "sha256": "af1221f5a1092c346baff747c8999af47e01c1a258d581a03b8cdac03f5998fa"
+    },
+    {
+      "path": "Module07/pictures/task4-temperature-reading.jpg",
+      "git_blob_sha": "e7159a524a5cfecced7e9cd40d2d98db61ab11f2",
+      "size": 101503,
+      "sha256": "e58a06f1b52b4cfd9689cc6b84a5a572cfa1a41b099da3e2bcd8f64afec45f02"
+    },
+    {
+      "path": "Module07/pictures/task4-wifi-disconnected.jpg",
+      "git_blob_sha": "ae6e99784d88a7df5e26cef9e02cff91970b0607",
+      "size": 107368,
+      "sha256": "dcac1b7282a96ff900391193ecc26c94e5983aaced5571a89364b8090181fb36"
+    },
+    {
+      "path": "Module07/pictures/task4-wifi-reconnected.jpg",
+      "git_blob_sha": "2f39ede4de0feba0bb563d833c9aea689855b4b5",
+      "size": 101637,
+      "sha256": "bafc42b5ba5171835e366708ce504415bba3f2e9e9f92e8c9432e4c0894b3c74"
+    }
+  ],
+  "attribution": "Student-confirmed same-group experiment records for Tasks 2, 3 and 4; original authorship and source retained.",
+  "student_confirmed_shared_tasks": [
+    2,
+    3,
+    4
+  ]
+}

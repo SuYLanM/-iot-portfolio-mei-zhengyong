@@ -87,7 +87,23 @@ The ToF module estimates distance from reflected light timing. A single threshol
 | Hysteresis and state-memory results | Documented by shared screenshots and report |
 | Button override | Documented by shared screenshot |
 | Actual arm angles / quantitative response speed | Not measured in the supplied evidence |
-| Full source and PlatformIO project | **Missing from the reference repository's Module07/codes folder** |
+| Full source and PlatformIO project | Recovered 2026-12-09; unaltered group files are linked below |
 | Local build, upload or new hardware test for Task 2 | Not performed |
 
-The source directory in the linked repository contains only an empty README. Source fragments visible in screenshots are not a complete firmware archive; this folder is therefore an evidence/report package, not a falsely advertised buildable project. Reproduction requires the group's original complete source/configuration. No upload commands are offered for a project that has not been recovered.
+At the initial 2026-12-02 import, only an empty codes README was available.
+The later source commit now supplies the full [firmware](group-project/src/main.cpp)
+and [PlatformIO configuration](group-project/platformio.ini), copied unchanged.
+The [new immutable snapshot](../reference/partner-20261209/Module07/README.md)
+and [hash manifest](../reference/partner-20261209/SOURCE.json) record this recovery;
+the previous snapshot is retained as historical evidence.
+
+The recovered source confirms GPIO21/22 I2C, GPIO18 Servo at 50 Hz with 1000-2000 us
+pulses, GPIO19 active-low override and the 300/350 mm state rule. Initialization
+failure halts before attaching the Servo; the runtime invalid-reading fallback
+therefore must not be described as a guaranteed position command on every boot
+failure. The sensor read can block until its 150 ms timeout and each loop ends
+with a 150 ms delay, so the button override is not instantaneous.
+
+This source was not reconstructed or newly tested. No local build or upload was
+performed for the recovered project; unpinned platform/library declarations do
+not prove exact versions from the original run.

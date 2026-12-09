@@ -1,3 +1,5 @@
+> Historical review for the 2026-12-02 publication. The 2026-12-09 local synchronization is documented in [SYNC_REVIEW.md](SYNC_REVIEW.md); its publication is now authorized by the student.
+
 # Module 7 — Publication scope and checks
 
 The student explicitly authorized uploading Module07 Tasks1/2 and the seven new photographs. The destination is the current portfolio repository, SuYLanM/-iot-portfolio-mei-zhengyong; LudwigMo's repository is an attributed source, not a write target. Only Module07 and the root README navigation change belong to this submission. The unrelated existing Module02 change and README_IMPORT.txt are excluded.

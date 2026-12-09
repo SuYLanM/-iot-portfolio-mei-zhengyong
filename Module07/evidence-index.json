@@ -1,5 +1,5 @@
 {
-  "review_date": "2026-12-02",
+  "review_date": "2026-12-09",
   "official_task_url": "https://github.com/iotempire/iotempire-teaching/blob/main/full-classes/hsbi-sensors-actuators-10d/modules/07-motors-and-motion-actuators.md",
   "official_raw_document_sha256": "d15c1b971a83a0138c0bfe029093a9ec634acf40857274ed9859258d1aae7c8b",
   "photos_and_screenshots": [
@@ -82,6 +82,96 @@
       "path": "task2-distance-servo/reference/original/pictures/task2-threshold-comparison.png",
       "sha256": "5d1e4f553025060a42f020b233c31ad3986e251806fd003442e17c9b0875708e",
       "origin": "Attributed shared-group repository screenshot/photo"
+    },
+    {
+      "path": "reference/partner-20261209/Module07/pictures/task2-hysteresis-far-to-near.png",
+      "sha256": "68374fa6b572d840cc54c14ea846bfd0545febbc6be52b8bd3bef312be009bc6",
+      "origin": "Immutable source snapshot; student-confirmed shared-group evidence; original bytes preserved."
+    },
+    {
+      "path": "reference/partner-20261209/Module07/pictures/task2-hysteresis-near-to-far.png",
+      "sha256": "4475a2915693b415da3ce6a35ff49ae501365d3197016764da7f1bceb4de30d7",
+      "origin": "Immutable source snapshot; student-confirmed shared-group evidence; original bytes preserved."
+    },
+    {
+      "path": "reference/partner-20261209/Module07/pictures/task2-interlock.png",
+      "sha256": "98df15f37b397f6ac6c16c29cb1d0a0cbc427866711c4f116696a5e37c45cf37",
+      "origin": "Immutable source snapshot; student-confirmed shared-group evidence; original bytes preserved."
+    },
+    {
+      "path": "reference/partner-20261209/Module07/pictures/task2-setup.jpg",
+      "sha256": "dc661fec6bb9d5f66459a4c2c479217ee5794592163d6079d43503f5b456c03d",
+      "origin": "Immutable source snapshot; student-confirmed shared-group evidence; original bytes preserved."
+    },
+    {
+      "path": "reference/partner-20261209/Module07/pictures/task2-threshold-comparison.png",
+      "sha256": "5d1e4f553025060a42f020b233c31ad3986e251806fd003442e17c9b0875708e",
+      "origin": "Immutable source snapshot; student-confirmed shared-group evidence; original bytes preserved."
+    },
+    {
+      "path": "reference/partner-20261209/Module07/pictures/task3-control-test.png",
+      "sha256": "7bec8f6cd240deb81c2712d6538553d3c5120b92a508432ab7e69e013734230d",
+      "origin": "Immutable source snapshot; student-confirmed shared-group evidence; original bytes preserved."
+    },
+    {
+      "path": "reference/partner-20261209/Module07/pictures/task3-current-measurement.mp4",
+      "sha256": "fcc952945de1513b57218df5f57b4fd986dff9c98fbf2d70e032aaf4cff21079",
+      "origin": "Immutable source snapshot; student-confirmed shared-group evidence; original bytes preserved."
+    },
+    {
+      "path": "reference/partner-20261209/Module07/pictures/task3-lock-demo.mp4",
+      "sha256": "ef15d07f9acdc3c3ad32269d90627c1a1c22ed0de58cc34e283daa400fae8a69",
+      "origin": "Immutable source snapshot; student-confirmed shared-group evidence; original bytes preserved."
+    },
+    {
+      "path": "reference/partner-20261209/Module07/pictures/task3-setup.jpg",
+      "sha256": "2685fd8486424ba6dd8a6acef72c327d0a0ab856f1816b5004912dd68ecc7602",
+      "origin": "Immutable source snapshot; student-confirmed shared-group evidence; original bytes preserved."
+    },
+    {
+      "path": "reference/partner-20261209/Module07/pictures/task3-temperature-120s.png",
+      "sha256": "d51ae27bc5359e03faa43432865258da1335fb8759dac6c48119605b124c7c7a",
+      "origin": "Immutable source snapshot; student-confirmed shared-group evidence; original bytes preserved."
+    },
+    {
+      "path": "reference/partner-20261209/Module07/pictures/task3-temperature-30s.png",
+      "sha256": "f99e86a60e5ba022c20beb53f615a02043245e23d84e14322f33dae616a7ce7f",
+      "origin": "Immutable source snapshot; student-confirmed shared-group evidence; original bytes preserved."
+    },
+    {
+      "path": "reference/partner-20261209/Module07/pictures/task3-temperature-60s.png",
+      "sha256": "8bbbe5afd8b8ee535a6ebd003b4e7a43a0ea7f6aba4b74325ba45a0e0b7d93be",
+      "origin": "Immutable source snapshot; student-confirmed shared-group evidence; original bytes preserved."
+    },
+    {
+      "path": "reference/partner-20261209/Module07/pictures/task3-temperature-begin.png",
+      "sha256": "d261858192adb2973130a37f9e897cabde64bde6d0a626c265c377cc1f96762d",
+      "origin": "Immutable source snapshot; student-confirmed shared-group evidence; original bytes preserved."
+    },
+    {
+      "path": "reference/partner-20261209/Module07/pictures/task4-hardware-setup.jpg",
+      "sha256": "f340fec4d2aea4e83bb87ab5808b8a4f3710005807af1a7efb6d63229b1f9866",
+      "origin": "Immutable source snapshot; student-confirmed shared-group evidence; original bytes preserved."
+    },
+    {
+      "path": "reference/partner-20261209/Module07/pictures/task4-sensor-unavailable.jpg",
+      "sha256": "af1221f5a1092c346baff747c8999af47e01c1a258d581a03b8cdac03f5998fa",
+      "origin": "Immutable source snapshot; student-confirmed shared-group evidence; original bytes preserved."
+    },
+    {
+      "path": "reference/partner-20261209/Module07/pictures/task4-temperature-reading.jpg",
+      "sha256": "e58a06f1b52b4cfd9689cc6b84a5a572cfa1a41b099da3e2bcd8f64afec45f02",
+      "origin": "Immutable source snapshot; student-confirmed shared-group evidence; original bytes preserved."
+    },
+    {
+      "path": "reference/partner-20261209/Module07/pictures/task4-wifi-disconnected.jpg",
+      "sha256": "dcac1b7282a96ff900391193ecc26c94e5983aaced5571a89364b8090181fb36",
+      "origin": "Immutable source snapshot; student-confirmed shared-group evidence; original bytes preserved."
+    },
+    {
+      "path": "reference/partner-20261209/Module07/pictures/task4-wifi-reconnected.jpg",
+      "sha256": "bafc42b5ba5171835e366708ce504415bba3f2e9e9f92e8c9432e4c0894b3c74",
+      "origin": "Immutable source snapshot; student-confirmed shared-group evidence; original bytes preserved."
     }
   ],
   "raw_records": [
@@ -115,8 +205,47 @@
   "no_new_hardware_actions": true,
   "shared_task2": {
     "report": "task2-distance-servo/README.md",
-    "source_commit": "48695f05f5207673e02478e09bc8a6f75af3ced1",
+    "source_commit": "61763bc5fb352154a276966c2bbf7793430fc9d9",
     "student_confirmed_shared_group_experiment": true,
-    "full_firmware_available": false
+    "full_firmware_available": true,
+    "project": "task2-distance-servo/group-project",
+    "previous_source_commit": "48695f05f5207673e02478e09bc8a6f75af3ced1"
+  },
+  "shared_group_update": {
+    "date": "2026-12-09",
+    "student_confirmed_shared_tasks": [
+      2,
+      3,
+      4
+    ],
+    "source_commit": "61763bc5fb352154a276966c2bbf7793430fc9d9",
+    "manifest": "reference/partner-20261209/SOURCE.json",
+    "local_build_or_upload_performed": false,
+    "measurements_are_simulated": false,
+    "task3": {
+      "report": "task3-drawer-lock/README.md",
+      "relay_gpio": 23,
+      "temperature_gpio": 4,
+      "button_gpio": 19,
+      "pulse_ms": 500,
+      "cooldown_ms": 5000,
+      "observed_current_A": 0.37,
+      "temperature_C": {
+        "before_pulse": 29.31,
+        "30s_after_start": 29.12,
+        "60s_after_start": 29.0,
+        "120s_after_start": 28.81
+      },
+      "continuous_thermal_limit_verified": false,
+      "original_local_sensor_fault_preserved": true
+    },
+    "task4": {
+      "report": "task4-wireless-temperature/README.md",
+      "route": "ESP32 AP -> HTTP JSON -> phone",
+      "observed_temperature_C": 27.62,
+      "sample_normal": 26,
+      "sample_at_disconnect": 33,
+      "sample_after_reconnect": 90
+    }
   }
 }

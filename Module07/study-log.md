@@ -73,7 +73,7 @@ This comparison distinguishes principles from this bench's evidence; it does not
 
 The software/excitation comparison and three principle explanations are completed documentation. Task 1 as a whole remains **Partially Completed**: servo type/fixed-angle and supply evidence, categorized servo currents, measured stepper rotations, full/half qualitative comparison, Holding warmth and DC stall-current evidence are not complete. A clearer DC running-current measurement is needed for a verified steady-state claim, but the observed 10–50mA range is valid as recorded.
 
-See [TASK1_CHECKLIST.md](TASK1_CHECKLIST.md) for explicit professor requirements versus optional corroboration. Do not execute blocked/stall tests merely to fill the table; teacher-approved protection or a documented instructor acceptance/alternative is required. Later sensor-loop/connectivity tasks are outside this Task 1 checklist.
+See [TASK1_CHECKLIST.md](TASK1_CHECKLIST.md) for explicit professor requirements versus optional corroboration. Do not execute blocked/stall tests merely to fill the table; teacher-approved protection or a documented instructor acceptance/alternative is required. Later tasks have separate reports and the whole-module checklist; they remain outside this Task 1 checklist.
 
 Sources: [official Module 7 Task 1](https://github.com/iotempire/iotempire-teaching/blob/main/full-classes/hsbi-sensors-actuators-10d/modules/07-motors-and-motion-actuators.md); preserved [Servo example provenance](task1-servo/reference/SOURCE.json), [stepper source audit](task1-stepper/EXCITATION_AUDIT.md), [DC experiment record](task1-dc-motor/EXPERIMENT_RESULTS_START01.md), and student reports identified above. This log is AI-assisted documentation; no pod agreement, teacher sign-off or new bench observation is invented.
 
@@ -87,8 +87,81 @@ The student confirmed participation in the shared experiment documented in [Ludw
 
 **Why this works:** Two switching boundaries create state memory and prevent small changes near one threshold from repeatedly changing the command. The override branch has priority over distance control. The target/default is a software convention, not a proof of certified safety or measured mechanical position.
 
-**Limits:** Full Task 2 firmware was not present in the reference repository (its codes directory contains only an empty README). No source reconstruction, local build, new upload or fabricated serial capture is claimed. Shared screenshots and original report are preserved byte-for-byte with provenance and license.
+**Source recovery update (2026-12-09):** Full Task 2 firmware was unavailable at the first import but is now preserved under [group-project](task2-distance-servo/group-project/src/main.cpp), with its [configuration](task2-distance-servo/group-project/platformio.ini). No reconstruction, local build, new upload or fabricated serial capture is claimed. Both source snapshots and the shared screenshots retain provenance and license.
 
 ## Added Task 1 photographs
 
 The [photo report](PHOTO_REPORT.md) now corroborates the 4.67 V Servo supply display and the DC 0.05 A display. Servo mA photos show about 4.3/4.2/4.5 on screen, but the apparent 10A socket/mA range pairing and measurement condition remain unverified. Approx. 4.3 mA stays Pending verification; no new categorized Servo currents, steady-state current, startup peak or Stall Current is inferred. Stepper wiring is now pictured, while actual 360° remains unverified.
+
+## Task 3 - Drawer lock (shared-group record)
+
+The student confirmed participation in the experiment documented at source commit
+`61763bc5fb352154a276966c2bbf7793430fc9d9`. The [Task 3 report](task3-drawer-lock/README.md)
+preserves the source, photograph, terminal screenshots and two videos. Shared
+wiring is relay GPIO23, button GPIO19, DS18B20 GPIO4 with reported 3.3 V supply
+and a measured 5.03 kohm pull-up. A separate 12 V circuit passes through COM/NO.
+The group program commands HIGH for 500 ms, then LOW and a 5 s cooldown; button
+presses are debounced for 30 ms and ignored while busy.
+
+**Observation:** the group reported clear latch movement and correction of a
+misplaced button wire. Approximately 0.37 A was displayed during activation; the
+short pulse did not resolve startup peak or steady holding current. Housing
+readings were 29.31 C before, 29.12 C at 30 s, 29.00 C at 60 s and 28.81 C at
+120 s. The activation counter stayed at one, so this is a post-pulse trace with
+no observed temperature rise, not a continuous-energization thermal test.
+
+**Why this works:** a solenoid converts coil current into magnetic force and
+binary plunger motion. Coil resistance also produces heat. A bounded pulse and
+cooldown reduce accumulated heating, but a safe repeated-duty limit requires
+measurements under the intended load and duty cycle.
+
+**Failure and limit:** a transient sensor-disconnected message followed switching;
+the cause remains unknown. External lock-coil suppression was not added and
+internal suppression was not verified. Continuous-ON 30/60 s temperatures,
+minute-long current drift, smell observation and a thermally justified maximum
+ON time remain missing. The imported group code prints sensor errors but does
+not inhibit a future pulse on that basis. No such test was run during this update.
+
+The local GPIO18/GPIO23 commissioning source and its zero-sensor/INVALID record
+remain intact. The group's GPIO23/GPIO4 result does not establish that the local
+rig was repaired. These real shared records are not synthetic replacement data.
+
+## Task 4 - One temperature off the bench (shared-group record)
+
+The selected route was **DS18B20 -> MiniKit -> Wi-Fi access point -> HTTP/JSON ->
+phone browser**, using `Module7-ESP32`, local address `192.168.4.1` and `/data`.
+The [Task 4 report](task4-wireless-temperature/README.md) includes the complete
+unaltered project and five photographs/screenshots. Temperature uses GPIO4,
+async 12-bit conversion and at least 750 ms wait. The browser requests the next
+sample one second after the preceding HTTP request finishes, with a 3 s timeout.
+
+**Observation:** the phone displayed 27.62 C and sample 26. With an unavailable
+sensor the page remained Connected and displayed a sensor-unavailable message.
+Disconnecting the phone from the AP produced No current reading / Connection
+lost, leaving sample 33 visible. After reconnection the page again displayed
+27.62 C, now at sample 90. These sample numbers show recorded page states, not a
+measured sampling rate or a count of lost packets.
+
+**Why this works:** JSON encodes the value and its validity independently of the
+network request. An HTTP response with `valid=false` distinguishes a sensor fault
+from a request timeout; repeated requests restore the display when the link
+returns. The phone's shown update time is response-receipt time rather than an
+ESP32 measurement timestamp.
+
+**Troubleshooting:** the first ESP32 reported brownout resets; changing to the
+MiniKit allowed the shared test to run, but no particular cable, board or power
+fault was isolated. With another hour, useful follow-up would be brownout
+root-cause analysis and longer link-reliability tests. MQTT/ESP-NOW are optional
+extensions for this chosen route, not fabricated completed trials.
+
+## Module 7 status after synchronization
+
+The remaining reports now follow the established English format and include
+source attribution, immutable media and code evidence. Tasks 2/4 are documented
+shared results; Tasks 1/3 retain explicit practical evidence gaps in the
+[whole-module checklist](MODULE07_CHECKLIST.md). All original Task 1 limits remain:
+DC readings 10-50 mA are observations, Servo approx. 4.3 mA is pending verification,
+Stepper actual 360 degrees is unverified, and Stall Current is Not measured.
+No imported source was compiled or uploaded, no hardware was operated and no
+GitHub commit was made during the initial local preparation. The user has now
+authorized publishing the prepared Module07 update.

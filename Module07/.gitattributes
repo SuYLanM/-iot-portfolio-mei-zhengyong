@@ -1,0 +1,8 @@
+# Preserve imported reference bytes and source hashes across Windows checkouts.
+reference/partner-20261209/** -text
+task2-distance-servo/group-project/** -text
+task3-drawer-lock/reference/group-project/** -text
+task4-wireless-temperature/src/main.cpp -text
+task4-wireless-temperature/platformio.ini -text
+# Preserve raw commissioning serial captures exactly as recorded.
+task3-drawer-lock/records/commissioning-boot*.txt -text

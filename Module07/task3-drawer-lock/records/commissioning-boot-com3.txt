@@ -1,0 +1,22 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+Drawer Lock v1 commissioning; no automatic actuation.
+12V LOAD MUST REMAIN DISCONNECTED. Unknown relay polarity => GPIO18 HIGH-Z.
+UART cannot detect terminal closure: enabled operation needs PING every <2s.
+Commands: STATUS / PULSE / START / STOP / PING; ! also requests immediate OFF.
+SENSOR FAULT: require one externally powered DS18B20; restart after wiring check.
+Temperature: INVALID / awaiting valid conversion; Relay command=OFF; GPIO18=HIGH-Z (polarity UNKNOWN); Actuation=DISABLED; Cooldown=LOCKED
+Temperature: INVALID / awaiting valid conversion; Relay command=OFF; GPIO18=HIGH-Z (polarity UNKNOWN); Actuation=DISABLED; Cooldown=LOCKED
+Temperature: INVALID / awaiting valid conversion; Relay command=OFF; GPIO18=HIGH-Z (polarity UNKNOWN); Actuation=DISABLED; Cooldown=LOCKED
+Temperature: INVALID / awaiting valid conversion; Relay command=OFF; GPIO18=HIGH-Z (polarity UNKNOWN); Actuation=DISABLED; Cooldown=LOCKED
+Temperature: INVALID / awaiting valid conversion; Relay command=OFF; GPIO18=HIGH-Z (polarity UNKNOWN); Actuation=DISABLED; Cooldown=LOCKED
+Temperature: INVALID / awaiting valid conversion; Relay command=OFF; GPIO18=HIGH-Z (polarity UNKNOWN); Actuation=DISABLED; Cooldown=LOCKED
+Temperature: INVALID / awaiting valid conversion; Relay command=OFF; GPIO18=HIGH-Z (polarity UNKNOWN); Actuation=DISABLED; Cooldown=LOCKED
