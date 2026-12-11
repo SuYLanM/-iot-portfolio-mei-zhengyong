@@ -67,7 +67,7 @@ This board does not break out GPIO 16, so the module's default pin is replaced b
 
 ## Learning Reflections
 
-[Individual reflections index and checklist](Reflections/README.md) · [Module 1](Reflections/ref01.md) · [Module 2](Reflections/ref02.md) · [Module 3](Reflections/ref03.md) · [Module 4](Reflections/ref04.md) · [Module 5](Reflections/ref05.md). The five evidence-based reflection drafts remain in `Reflections/`; personal confirmation is pending where noted.
+[Individual reflections index and checklist](Reflections/README.md) · [Module 1](Reflections/ref01.md) · [Module 2](Reflections/ref02.md) · [Module 3](Reflections/ref03.md) · [Module 4](Reflections/ref04.md) · [Module 5](Reflections/ref05.md) · [Module 6](Reflections/ref06.md) · [Module 7](Reflections/ref07.md). The seven evidence-based reflection drafts remain in `Reflections/`; personal confirmation is pending where noted.
 
 ## Repository Structure
 

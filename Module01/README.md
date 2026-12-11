@@ -1,5 +1,25 @@
 # Module 01 — Hardware Experiments
 
+<!-- module-navigation:start -->
+[Portfolio home](../README.md) · [Reflection index](../Reflections/README.md) · [Module 2 →](../Module02/README.md)
+
+## Contents
+
+- [Learning Goals](#learning-goals)
+- [Individual Reflection](#individual-reflection)
+- [Task Navigation](#task-navigation)
+- [Group Members](#group-members)
+- [Task 1 — LED Blinking](#task-1--led-blinking)
+- [Task 2 — Button Debouncing](#task-2--button-debouncing)
+- [Task 3 — Potentiometer ADC](#task-3--potentiometer-adc)
+- [Task 4 — LDR Light Sensor](#task-4--ldr-light-sensor)
+- [Task 5 — Digital Filtering](#task-5--digital-filtering)
+- [Serial Tools and Timing — Pending Follow-up](#serial-tools-and-timing--pending-follow-up)
+- [Pre-study and Preparation](#pre-study-and-preparation)
+- [Running the Arduino Examples](#running-the-arduino-examples)
+- [Study log](#study-log)
+<!-- module-navigation:end -->
+
 **Mei Zhengyong · HSBI Sensors & Actuators**
 [Portfolio home](../README.md) · [Hardware image index](../Hardware/pictures/README.md)
 
@@ -24,6 +44,17 @@ Status describes the linked evidence, not an instructor assessment.
 Read my [Module 1 Individual Reflection](../Reflections/ref01.md) for learning takeaways, difficulties, AI verification, and self-assessment against the learning goals.
 
 [Learning Goals](#learning-goals) · [Study log](#study-log)
+
+## Task Navigation
+
+| Task / activity | Open report or section |
+|---|---|
+| 1 - LED blinking | [Open](#task-1--led-blinking) |
+| 2 - Button debounce | [Open](#task-2--button-debouncing) |
+| 3 - Potentiometer ADC | [Open](#task-3--potentiometer-adc) |
+| 4 - LDR | [Open](#task-4--ldr-light-sensor) |
+| 5 - Digital filtering | [Open](#task-5--digital-filtering) |
+| Serial/timing follow-up | [Open](#serial-tools-and-timing--pending-follow-up) |
 
 ## Group Members
 
@@ -96,7 +127,6 @@ The real ambient/brighter/covered screenshots support qualitative response. Nomi
 Open one same-name sketch folder at a time. Target: classic ESP32 / **ESP32 Dev Module**, Espressif Core **3.3.12**; serial 115200 baud (COM3 was used in the supplied evidence). No third-party libraries are required. Confirm physical pins and components before rewiring. The source filenames are intentionally preserved.
 
 [Code index](code/README.md) · [Validation record](validation.md) · [Repository audit](../docs/repository-audit.md). Blank tables mean unmeasured, never zero. Reports distinguish commanded GPIO states, ideal calculations, API estimates and independent measurements.
-
 
 ## Study log
 

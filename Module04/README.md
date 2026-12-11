@@ -1,4 +1,27 @@
-# Module 4 — Liquid Measurement & Sensor Selection
+# Module 04 — Liquid Measurement & Sensor Selection
+
+<!-- module-navigation:start -->
+[Portfolio home](../README.md) · [Reflection index](../Reflections/README.md) · [← Module 3](../Module03/README.md) · [Module 5 →](../Module05/README.md)
+
+## Contents
+
+- [Learning Goals](#learning-goals)
+- [Individual Reflection](#individual-reflection)
+- [Task Navigation](#task-navigation)
+- [Module Overview](#module-overview)
+- [Learning Objectives](#learning-objectives)
+- [Equipment](#equipment)
+- [Task 1 – Conductive Water Level Detection](#task-1--conductive-water-level-detection)
+- [Task 2 – Capacitive Liquid Level Measurement](#task-2--capacitive-liquid-level-measurement)
+- [Task 3 – Six-Axis IMU Measurement](#task-3--six-axis-imu-measurement)
+- [Section 4 – Binary Water Detection](#section-4--binary-water-detection)
+- [Section 5 – IMU Motion Detection and Sea-State Classification](#section-5--imu-motion-detection-and-sea-state-classification)
+- [Section 6 – Decision Sheet for Four Tanks](#section-6--decision-sheet-for-four-tanks)
+- [Overall Discussion](#overall-discussion)
+- [Conclusion](#conclusion)
+- [References and Contributions](#references-and-contributions)
+- [Study log](#study-log)
+<!-- module-navigation:end -->
 
 ## Learning Goals
 
@@ -18,6 +41,17 @@ Status describes the linked evidence, not an instructor assessment.
 Read my [Module 4 Individual Reflection](../Reflections/ref04.md) for learning takeaways, difficulties, AI verification, and self-assessment against the learning goals.
 
 [Learning Goals](#learning-goals) · [Study log](#study-log)
+
+## Task Navigation
+
+| Task / activity | Open report or section |
+|---|---|
+| 1 - Conductive water level | [Open](#task-1--conductive-water-level-detection) |
+| 2 - Capacitive level | [Open](#task-2--capacitive-liquid-level-measurement) |
+| 3 - Six-axis IMU | [Open](#task-3--six-axis-imu-measurement) |
+| 4 - Binary detection (attributed reference) | [Open](#section-4--binary-water-detection) |
+| 5 - Sea-state classification (attributed reference) | [Open](#section-5--imu-motion-detection-and-sea-state-classification) |
+| 6 - Tank decision sheet (attributed reference) | [Open](#section-6--decision-sheet-for-four-tanks) |
 
 ## Module Overview
 
@@ -157,7 +191,6 @@ The portfolio demonstrates binary water detection and six-axis motion logging. A
 - Sections 4–6 retain LudwigMo’s original text, reported results, sketches, and images in the partner archive, including the source license. Measurements and recommendations there are credited to LudwigMo. No standalone partner CSV was supplied for these sections. [Partner reference and license](partner_reference/README.md)
 - The ultrasonic setup photos come from LudwigMo’s Sections 2 and 3 and are reproduced as supporting evidence for the tank decision. Mei’s original cup photograph and wiring close-up accompany Task 2. [Partner calibration and disturbance tests](https://github.com/LudwigMo/sensorik-aktorik-portfolio/blob/a91cfa6491b854ff9ea7858242c6c1142b48ca65/Module04/README.md#2-volume-calibration-and-validation)
 - The course workbook defines the learning goals and the joint decision sheet and demonstration deliverables. [HSBI Module 4 workbook](https://github.com/iotempire/iotempire-teaching/blob/main/full-classes/hsbi-sensors-actuators-10d/modules/04-liquid-measurement-and-sensor-selection.md)
-
 
 ## Study log
 

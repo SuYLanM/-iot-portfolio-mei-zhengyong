@@ -1,4 +1,27 @@
-# Module 5 — LEDs and Light as Output
+# Module 05 — LEDs and Light as Output
+
+<!-- module-navigation:start -->
+[Portfolio home](../README.md) · [Reflection index](../Reflections/README.md) · [← Module 4](../Module04/README.md) · [Module 6 →](../Module06/README.md)
+
+## Contents
+
+- [Learning Goals](#learning-goals)
+- [Individual Reflection](#individual-reflection)
+- [Task Navigation](#task-navigation)
+- [Module Overview](#module-overview)
+- [Equipment](#equipment)
+- [Wiring — Task 1](#wiring--task-1)
+- [Wiring — Task 2](#wiring--task-2)
+- [Wiring — Task 3](#wiring--task-3)
+- [Build and flash](#build-and-flash)
+- [Verified serial output — Task 1](#verified-serial-output--task-1)
+- [Study log](#study-log)
+- [Evidence to add](#evidence-to-add)
+- [Project navigation and serial control](#project-navigation-and-serial-control)
+- [Measured currents and calculated estimates](#measured-currents-and-calculated-estimates)
+- [Strip power budget — computed versus measured](#strip-power-budget--computed-versus-measured)
+- [Task 4 — Share the repo audit](#task-4--share-the-repo-audit)
+<!-- module-navigation:end -->
 
 ## Learning Goals
 
@@ -19,6 +42,15 @@ Status describes the linked evidence, not an instructor assessment.
 Read my [Module 5 Individual Reflection](../Reflections/ref05.md) for learning takeaways, difficulties, AI verification, and self-assessment against the learning goals.
 
 [Learning Goals](#learning-goals) · [Study log](#study-log)
+
+## Task Navigation
+
+| Task / activity | Open report or section |
+|---|---|
+| 1 - LED fade | [Open](task1-led/README.md) |
+| 2 - RGB control and current evidence | [Open](task2-rgb/README.md) |
+| 3 - Addressable strip | [Open](task3-strip/README.md) |
+| 4 - Share-repository audit | [Open](#task-4--share-the-repo-audit) |
 
 ## Module Overview
 
@@ -250,7 +282,6 @@ and any jointly agreed learning remain pending; this review does not claim them.
 6. Measured strip current at `SetLuminance(80)`: baseline, one pixel, all eight,
    so the 30 / 60 / 144 rows can be derived rather than only asserted.
 7. Actual Discord share link or screenshot and any later measurement records; the existing Study log preserves current limitations.
-
 
 ## Project navigation and serial control
 

@@ -1,5 +1,18 @@
 # Module 03 — Sensor Characterization, Calibration & Data Quality
 
+<!-- module-navigation:start -->
+[Portfolio home](../README.md) · [Reflection index](../Reflections/README.md) · [← Module 2](../Module02/README.md) · [Module 4 →](../Module04/README.md)
+
+## Contents
+
+- [Learning Goals](#learning-goals)
+- [Individual Reflection](#individual-reflection)
+- [Task Navigation](#task-navigation)
+- [Final status with supplementary simulation](#final-status-with-supplementary-simulation)
+- [Tools and outputs](#tools-and-outputs)
+- [Study log](#study-log)
+<!-- module-navigation:end -->
+
 [Portfolio](../README.md) · [Course brief](https://github.com/iotempire/iotempire-teaching/blob/main/full-classes/hsbi-sensors-actuators-10d/modules/03-sensor-characterization-and-calibration.md) · [Bench guide](bench-guide.md) · [Lab report](reports/lab-report.md) · [Evidence](evidence/README.md)
 
 [Final submission audit](reports/final-submission-audit.md) lists each current requirement, the archived deliverables and the outstanding activities. This portfolio is submission-ready as a transparent record of achieved work, with the incomplete requirements disclosed.
@@ -33,6 +46,15 @@ Status describes the linked evidence, not an instructor assessment.
 Read my [Module 3 Individual Reflection](../Reflections/ref03.md) for learning takeaways, difficulties, AI verification, and self-assessment against the learning goals.
 
 [Learning Goals](#learning-goals) · [Study log](#study-log)
+
+## Task Navigation
+
+| Task / activity | Open report or section |
+|---|---|
+| Characterization tasks, raw records and analysis | [Open](reports/lab-report.md) |
+| Bench procedure | [Open](bench-guide.md) |
+| Evidence and acquisition records | [Open](evidence/README.md) |
+| Requirement audit | [Open](reports/final-submission-audit.md) |
 
 ## Final status with supplementary simulation
 

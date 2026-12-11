@@ -1,5 +1,19 @@
 # Module 02 — Buses, I2C and Sensor Addressing
 
+<!-- module-navigation:start -->
+[Portfolio home](../README.md) · [Reflection index](../Reflections/README.md) · [← Module 1](../Module01/README.md) · [Module 3 →](../Module03/README.md)
+
+## Contents
+
+- [Learning Goals](#learning-goals)
+- [Individual Reflection](#individual-reflection)
+- [Group Members](#group-members)
+- [Task Navigation](#task-navigation)
+- [Wiring, Code and Evidence](#wiring-code-and-evidence)
+- [Next Actual Session](#next-actual-session)
+- [Study log](#study-log)
+<!-- module-navigation:end -->
+
 **Task 9 A stages verified: real CH0 LOW/HIGH and ESP8266-source PWM captures, 10,000 samples each.** [Original .sr files, replay screenshots and checks](evidence/task09-logic-analyzer/README.md). [PWM record and sample-derived measurements](evidence/task09-esp8266-pwm.md) include a new grounded retest; the initial run lacked its dedicated ground wire and is retained as historical evidence; [NACK-only I2C capture](evidence/task09-esp8266-i2c.md) is now verified; sensor ACK/data, independent timebase calibration and the class decision remain Pending; other Module 02 hardware tasks retain their existing status.
 
 [Portfolio home](../README.md) · [Official Module 2](https://github.com/iotempire/iotempire-teaching/blob/main/full-classes/hsbi-sensors-actuators-10d/modules/02-i2c-and-sensor-addressing.md) · [Requirements checklist](task-checklist.md) · [Sources / verification](references.md)
@@ -75,7 +89,6 @@ The original required English output filenames are retained. Task 2 now uses **b
 6. Complete personal/pod understanding, neighbouring-pod discussion and real Discord sharing. Optional Task 10 follows working instrumentation.
 
 Existing Module 01, Module 0, Reflection and original template archive remain intact. [Original Module 02 template](../docs/archive/module02-template.txt) is historical material, not completed evidence.
-
 
 ## Study log
 
