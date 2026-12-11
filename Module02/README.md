@@ -7,7 +7,7 @@
 
 - [Learning Goals](#learning-goals)
 - [Individual Reflection](#individual-reflection)
-- [Group Members](#group-members)
+- [Team Contributions](#team-contributions)
 - [Task Navigation](#task-navigation)
 - [Wiring, Code and Evidence](#wiring-code-and-evidence)
 - [Next Actual Session](#next-actual-session)
@@ -38,12 +38,35 @@ Read my [Module 2 Individual Reflection](../Reflections/ref02.md) for learning t
 
 [Learning Goals](#learning-goals) · [Study log](#study-log)
 
-## Group Members
+<a id="group-members"></a>
 
-- Mei Zhengyong — GitHub: [@SuYLanM](https://github.com/SuYLanM)
-- Felix — GitHub: [@Felix-Gaoxinyu](https://github.com/Felix-Gaoxinyu)
+## Team Contributions
 
-Individual experimental/discussion contributions will be recorded only after they occur. The group has selected **Task 2 — Pod 4: CAN Bus**. **Research Prepared / CAN Hardware Test Pending**; the classroom pitch, sharing and final class instrument choice remain Pending.
+The following overall roles for jointly performed Module 2 work were confirmed
+by the student. Task-specific records and externally credited work retain their
+original attribution; pending activities remain pending.
+
+### Mei Zhengyong
+
+- Firmware development and programming
+- Experimental photography and documentation
+
+### Gao Xinyu
+
+- Circuit wiring and hardware connections
+
+Partner's portfolio: [Felix-Gaoxinyu/iot-portfolio](https://github.com/Felix-Gaoxinyu/iot-portfolio)
+
+### Scope and record checks
+
+The overall division applies to the actual bus/I2C/instrument work recorded here.
+The [CAN profile](bus-can.md) and [prepared speech](can-pitch.md) already name both
+members; their specific research and speaking contributions should be confirmed
+separately rather than reduced to the firmware/wiring split. The speech remains
+prepared, not delivered, and CAN hardware, sharing and classroom decisions retain
+their existing pending status.
+
+The group has selected **Task 2 — Pod 4: CAN Bus**. **Research Prepared / CAN Hardware Test Pending**; the classroom pitch, sharing and final class instrument choice remain Pending.
 
 ## Task Navigation
 

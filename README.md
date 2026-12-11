@@ -1,14 +1,28 @@
-# HSBI Sensors & Actuators — Learning Portfolio
+# Personal Portfolio, Sensors and Actuators (Sensorik und Aktorik)
 
-**Student:** Mei Zhengyong
-**Course:** Sensors and Actuators / Sensorik und Aktorik, HSBI, WS 2026/27
+HSBI, WS 2026/27. Instructor: Ulrich Norbisrath (Ulno).
+
+**Author:** Mei Zhengyong, 50279940 — [@SuYLanM](https://github.com/SuYLanM)
+
+**Pod partner:** Gao Xinyu, 50292679 — [@Felix-Gaoxinyu](https://github.com/Felix-Gaoxinyu), partner portfolio: [Felix-Gaoxinyu/iot-portfolio](https://github.com/Felix-Gaoxinyu/iot-portfolio)
 
 This portfolio documents preparation, ESP32 experiments, Arduino source code and learning evidence. Reports separate observations from calculations and identify measurements still needed. Hardware demonstrations are not claims of instructor grading or complete fulfillment of every course requirement.
 
-## Group Members
+## Task Pod — Roles and Contributions
 
-- Mei Zhengyong — GitHub: [@SuYLanM](https://github.com/SuYLanM)    50279940                
-- Gao Xinyu — GitHub: [@Felix-Gaoxinyu](https://github.com/Felix-Gaoxinyu)    50292679
+| Member | Student ID | Main Responsibilities | GitHub Portfolio |
+|---|---|---|---|
+| Mei Zhengyong | 50279940 | Firmware development, programming, experimental photography and evidence collection | [@SuYLanM](https://github.com/SuYLanM/-iot-portfolio-mei-zhengyong) |
+| Gao Xinyu | 50292679 | Circuit wiring, hardware connections and physical assembly | [@Felix-Gaoxinyu](https://github.com/Felix-Gaoxinyu/iot-portfolio) |
+
+The experiments in Modules 1–7 were carried out collaboratively within our Task Pod. Mei Zhengyong was primarily responsible for programming and photographic documentation, while Gao Xinyu was primarily responsible for circuit wiring and hardware connections. Both members contributed to the experimental work.
+
+Mei also handled source code implementation and testing; Gao provided hardware
+connection support during testing. These are the student-confirmed overall roles
+for jointly performed work, not a claim that every planned task was completed or
+that externally attributed experiments were performed by this pair. Existing
+task-specific records and source authorship take precedence. Module 8 final-project
+roles are outside this allocation.
 
 ## Module 01 Hardware Experiments
 

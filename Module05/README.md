@@ -7,6 +7,7 @@
 
 - [Learning Goals](#learning-goals)
 - [Individual Reflection](#individual-reflection)
+- [Team Contributions](#team-contributions)
 - [Task Navigation](#task-navigation)
 - [Module Overview](#module-overview)
 - [Equipment](#equipment)
@@ -42,6 +43,31 @@ Status describes the linked evidence, not an instructor assessment.
 Read my [Module 5 Individual Reflection](../Reflections/ref05.md) for learning takeaways, difficulties, AI verification, and self-assessment against the learning goals.
 
 [Learning Goals](#learning-goals) · [Study log](#study-log)
+
+## Team Contributions
+
+The following overall roles for jointly performed Module 5 work were confirmed
+by the student. Task-specific records and externally credited work retain their
+original attribution; pending activities remain pending.
+
+### Mei Zhengyong
+
+- Firmware development and programming
+- Experimental photography and documentation
+
+### Gao Xinyu
+
+- Circuit wiring and hardware connections
+
+Partner's portfolio: [Felix-Gaoxinyu/iot-portfolio](https://github.com/Felix-Gaoxinyu/iot-portfolio)
+
+### Scope and record checks
+
+These roles apply to the jointly performed LED, RGB and addressable-strip work.
+Photographic ownership documents Mei's evidence collection; it does not imply
+that he alone assembled the circuits. Existing GPIO, luminance, current and
+measurement limitations remain in force. Prepared repository-sharing material
+is not evidence that a Discord post or presentation occurred.
 
 ## Task Navigation
 

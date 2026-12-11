@@ -8,7 +8,7 @@
 - [Learning Goals](#learning-goals)
 - [Individual Reflection](#individual-reflection)
 - [Task Navigation](#task-navigation)
-- [Group Members](#group-members)
+- [Team Contributions](#team-contributions)
 - [Task 1 — LED Blinking](#task-1--led-blinking)
 - [Task 2 — Button Debouncing](#task-2--button-debouncing)
 - [Task 3 — Potentiometer ADC](#task-3--potentiometer-adc)
@@ -56,10 +56,31 @@ Read my [Module 1 Individual Reflection](../Reflections/ref01.md) for learning t
 | 5 - Digital filtering | [Open](#task-5--digital-filtering) |
 | Serial/timing follow-up | [Open](#serial-tools-and-timing--pending-follow-up) |
 
-## Group Members
+<a id="group-members"></a>
 
-- Mei Zhengyong — GitHub: [@SuYLanM](https://github.com/SuYLanM)
-- Felix — GitHub: [@Felix-Gaoxinyu](https://github.com/Felix-Gaoxinyu)
+## Team Contributions
+
+The following overall roles for jointly performed Module 1 work were confirmed
+by the student. Task-specific records and externally credited work retain their
+original attribution; pending activities remain pending.
+
+### Mei Zhengyong
+
+- Firmware development and programming
+- Experimental photography and documentation
+
+### Gao Xinyu
+
+- Circuit wiring and hardware connections
+
+Partner's portfolio: [Felix-Gaoxinyu/iot-portfolio](https://github.com/Felix-Gaoxinyu/iot-portfolio)
+
+### Scope and record checks
+
+These roles apply to the jointly performed LED, button, ADC and LDR work recorded
+here. Digital-filter preparation and serial/timing follow-up are not converted
+into completed hardware experiments by this role statement. Specific feedback,
+classroom exchanges and Discord sharing remain unconfirmed.
 
 ## Task 1 — LED Blinking
 
@@ -143,5 +164,6 @@ The Module 1 filters and timing comparisons remain prepared rather than tested.
 Later Module 3 results are linked as progression, not retroactive Module 1 data.
 
 My [individual reflection](../Reflections/ref01.md) is a retrospective draft for
-my confirmation. Felix is listed in the existing group record; specific work
-allocation, feedback, discussions and Discord sharing remain unconfirmed.
+my confirmation. The overall programming/documentation and wiring roles are now confirmed
+in Team Contributions. Specific feedback, discussions and Discord sharing
+remain unconfirmed.

@@ -7,6 +7,7 @@
 
 - [Learning Goals](#learning-goals)
 - [Individual Reflection](#individual-reflection)
+- [Team Contributions](#team-contributions)
 - [Task Navigation](#task-navigation)
 - [Study log](#study-log)
 <!-- module-navigation:end -->
@@ -30,6 +31,30 @@ Status describes the linked evidence, not an instructor assessment. Partner reco
 Read my [Module 6 Individual Reflection](../Reflections/ref06.md) for learning takeaways, difficulties, AI verification, and self-assessment against the learning goals.
 
 [Learning Goals](#learning-goals) · [Study log](#study-log)
+
+## Team Contributions
+
+The following overall roles for jointly performed Module 6 work were confirmed
+by the student. Task-specific records and externally credited work retain their
+original attribution; pending activities remain pending.
+
+### Mei Zhengyong
+
+- Firmware development and programming
+- Experimental photography and documentation
+
+### Gao Xinyu
+
+- Circuit wiring and hardware connections
+
+Partner's portfolio: [Felix-Gaoxinyu/iot-portfolio](https://github.com/Felix-Gaoxinyu/iot-portfolio)
+
+### Scope and record checks
+
+The confirmed two-person allocation applies to the collaborative Task 3 runner
+work. Task 1 and Task 2 are LudwigMo's attributed reference experiments; their
+firmware, measurements and media are not relabelled as Mei/Gao's own trials.
+Own power-ceiling, sound/tilt and longer interaction evidence remain pending.
 
 ## Task Navigation
 

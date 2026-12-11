@@ -7,6 +7,7 @@
 
 - [Learning Goals](#learning-goals)
 - [Individual Reflection](#individual-reflection)
+- [Team Contributions](#team-contributions)
 - [Task Navigation](#task-navigation)
 - [Final status with supplementary simulation](#final-status-with-supplementary-simulation)
 - [Tools and outputs](#tools-and-outputs)
@@ -46,6 +47,31 @@ Status describes the linked evidence, not an instructor assessment.
 Read my [Module 3 Individual Reflection](../Reflections/ref03.md) for learning takeaways, difficulties, AI verification, and self-assessment against the learning goals.
 
 [Learning Goals](#learning-goals) · [Study log](#study-log)
+
+## Team Contributions
+
+The following overall roles for jointly performed Module 3 work were confirmed
+by the student. Task-specific records and externally credited work retain their
+original attribution; pending activities remain pending.
+
+### Mei Zhengyong
+
+- Firmware development and programming
+- Experimental photography and documentation
+
+### Gao Xinyu
+
+- Circuit wiring and hardware connections
+
+Partner's portfolio: [Felix-Gaoxinyu/iot-portfolio](https://github.com/Felix-Gaoxinyu/iot-portfolio)
+
+### Scope and record checks
+
+This allocation covers jointly performed circuit experiments and documentation.
+Existing acquisition-provenance limits, supplied datasets, conditional analysis
+and explicitly labelled supplementary simulation remain unchanged. The actual
+operator and contribution for any dataset without clear provenance require
+task-specific confirmation; the general roles do not supply that evidence.
 
 ## Task Navigation
 

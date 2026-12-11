@@ -7,6 +7,7 @@
 
 - [Learning Goals](#learning-goals)
 - [Individual Reflection](#individual-reflection)
+- [Team Contributions](#team-contributions)
 - [Task Navigation](#task-navigation)
 - [Study log](#study-log)
 - [Important interpretation of the results](#important-interpretation-of-the-results)
@@ -42,6 +43,33 @@ Read my [Module 7 Individual Reflection](../Reflections/ref07.md) for learning t
 
 [Learning Goals](#learning-goals) · [Study log](#study-log)
 
+## Team Contributions
+
+The following overall roles for jointly performed Module 7 work were confirmed
+by the student. Task-specific records and externally credited work retain their
+original attribution; pending activities remain pending.
+
+### Mei Zhengyong
+
+- Firmware development and programming
+- Experimental photography and documentation
+
+### Gao Xinyu
+
+- Circuit wiring and hardware connections
+
+Partner's portfolio: [Felix-Gaoxinyu/iot-portfolio](https://github.com/Felix-Gaoxinyu/iot-portfolio)
+
+### Scope and record checks
+
+The allocation describes this Task Pod's contribution to jointly performed work,
+including the confirmed shared-group records. LudwigMo's source/report credits
+for Tasks 2–4 remain intact; a general programming role does not transfer
+authorship of every imported file. Different local and shared lock pin mappings,
+the original local sensor fault and all unmeasured current/angle/thermal results
+remain unchanged. Any task-specific exception should be confirmed against its
+original record before a more detailed individual contribution is claimed.
+
 ## Task Navigation
 
 | Task | Project and evidence | Status and main result |
@@ -74,8 +102,8 @@ repair the earlier local lock-sensor fault.
 
 The remaining evidence gaps are in the [whole-module checklist](MODULE07_CHECKLIST.md).
 Command counts, provisional current displays and the lock's single-pulse
-temperature trace retain their limitations. Specific peer responsibilities and
-instructor feedback are not inferred from the source archive. See my
+temperature trace retain their limitations. The overall Task Pod roles above are student-confirmed; task-specific
+exceptions and instructor feedback are not inferred from the source archive. See my
 [individual reflection](../Reflections/ref07.md) for the corresponding review.
 
 ## Important interpretation of the results

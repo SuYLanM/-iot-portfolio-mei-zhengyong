@@ -19,7 +19,7 @@
 - [Section 6 – Decision Sheet for Four Tanks](#section-6--decision-sheet-for-four-tanks)
 - [Overall Discussion](#overall-discussion)
 - [Conclusion](#conclusion)
-- [References and Contributions](#references-and-contributions)
+- [Team Contributions](#team-contributions)
 - [Study log](#study-log)
 <!-- module-navigation:end -->
 
@@ -185,7 +185,32 @@ The two conductive demonstrations support wet/dry detection in their respective 
 
 The portfolio demonstrates binary water detection and six-axis motion logging. A calibrated continuous volume display still needs measurements at known fill volumes and independent validation. The tank-selection proposal uses distinct primary and backup principles because the four tanks have different decisions and failure modes.
 
-## References and Contributions
+<a id="references-and-contributions"></a>
+
+## Team Contributions
+
+The following overall roles for jointly performed Module 4 work were confirmed
+by the student. Task-specific records and externally credited work retain their
+original attribution; pending activities remain pending.
+
+### Mei Zhengyong
+
+- Firmware development and programming
+- Experimental photography and documentation
+
+### Gao Xinyu
+
+- Circuit wiring and hardware connections
+
+Partner's portfolio: [Felix-Gaoxinyu/iot-portfolio](https://github.com/Felix-Gaoxinyu/iot-portfolio)
+
+### Scope and existing attribution
+
+The roles above apply to the jointly performed Task 1–3 work. Sections 4–6 and
+the imported ultrasonic/reference material remain credited to LudwigMo; they are
+not reassigned to Mei or Gao. Existing task-specific credits are retained below.
+
+### References and existing task-specific credits
 
 - Mei Zhengyong contributed the Task 1–3 sketches, acquisition records, analyses, and reports.
 - Sections 4–6 retain LudwigMo’s original text, reported results, sketches, and images in the partner archive, including the source license. Measurements and recommendations there are credited to LudwigMo. No standalone partner CSV was supplied for these sections. [Partner reference and license](partner_reference/README.md)
