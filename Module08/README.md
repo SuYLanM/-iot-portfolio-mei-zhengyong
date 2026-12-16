@@ -1,4 +1,4 @@
-# Module 9 Final Project — Motion Pool
+# Module 8 Final Project — Motion Pool
 
 Motion-controlled 3D billiards with StickS3, ESP-NOW, MiniKit and HUB75.
 
