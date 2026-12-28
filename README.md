@@ -27,7 +27,7 @@ roles are outside this allocation.
 ## Module 08 — Motion Pool
 
 - [Module 08](Module08/README.md) — my game tests, software changes, evidence, presentation and reflection.
-- [Final Project](Module08/Final-Project.md) — shared release, setup guide, source code, video, slides and measurements.
+- [Final Project](Final%20Project/README.md) — shared release, setup guide, source code, video, slides and measurements.
 
 ## Module 01 Hardware Experiments
 

@@ -4,7 +4,7 @@
 
 I am Mei Zhengyong ([@SuYLanM](https://github.com/SuYLanM)). My goal was to make a physical cue feel predictable in our 3D billiards game. A player should be able to turn the cue, pause to line up a shot and then strike once, without an adjustment accidentally moving the cue ball.
 
-[Final Project](Final-Project.md) · [Course requirements](https://github.com/iotempire/iotempire-teaching/blob/main/full-classes/hsbi-sensors-actuators-10d/modules/08-final-project.md)
+[Final Project](../Final%20Project/README.md) · [Course requirements](https://github.com/iotempire/iotempire-teaching/blob/main/full-classes/hsbi-sensors-actuators-10d/modules/08-final-project.md)
 
 ### My actual contribution
 
@@ -42,9 +42,9 @@ These are observations from our team’s tests. I used them to decide what to ch
 
 | Stage | What I did | Evidence |
 |---|---|---|
-| Establish a baseline | Compared stationary, rotation, pullback and forward traces before tuning the detector. | [Stroke data and test records](submission/Motion-Pool-Stroke-Detection-Data.zip) |
-| Refine and retest | Reproduced an early shot, adjusted the guard and checked recovery after disconnection. | [Source and firmware](submission/Motion-Pool-Source.zip) · [Test notes](submission/Motion-Pool-Individual-Portfolio.md) |
-| Demonstrate the system | Recorded gameplay and presented the controls in the order a new player uses them. | [Demo video](submission/Motion-Pool-Demo-Clip.mp4) · [Presentation](submission/Motion-Pool-Presentation.pptx) |
+| Establish a baseline | Compared stationary, rotation, pullback and forward traces before tuning the detector. | [Stroke data and test records](../Final%20Project/submission/Motion-Pool-Stroke-Detection-Data.zip) |
+| Refine and retest | Reproduced an early shot, adjusted the guard and checked recovery after disconnection. | [Source and firmware](../Final%20Project/submission/Motion-Pool-Source.zip) · [Test notes](../Final%20Project/submission/Motion-Pool-Individual-Portfolio.md) |
+| Demonstrate the system | Recorded gameplay and presented the controls in the order a new player uses them. | [Demo video](../Final%20Project/submission/Motion-Pool-Demo-Clip.mp4) · [Presentation](../Final%20Project/submission/Motion-Pool-Presentation.pptx) |
 
 ## My reflection
 
