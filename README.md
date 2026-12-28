@@ -24,6 +24,11 @@ that externally attributed experiments were performed by this pair. Existing
 task-specific records and source authorship take precedence. Module 8 final-project
 roles are outside this allocation.
 
+## Module 08 — Motion Pool
+
+- [Module 08](Module08/README.md) — my game tests, software changes, evidence, presentation and reflection.
+- [Final Project](Module08/Final-Project.md) — shared release, setup guide, source code, video, slides and measurements.
+
 ## Module 01 Hardware Experiments
 
 [Open the Module 01 experiment guide](Module01/README.md) for wiring, serial screenshots, code instructions and follow-up records.
