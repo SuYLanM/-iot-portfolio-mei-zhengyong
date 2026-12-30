@@ -13,7 +13,16 @@ I am Mei Zhengyong ([@SuYLanM](https://github.com/SuYLanM)). My goal was to make
 - **Collecting evidence.** I photographed the setup, saved sensor readings and shot logs, and recorded the gameplay video. I used the event IDs and timestamps to compare the controller input with the browser response. The downloadable records below include the data and video.
 - **Final presentation.** I focused on how to play. I showed how to select StickS3 Controller, hold the cue still for calibration, rotate to aim, press A to lock, draw back and push forward. I explained how the player can check the power and score, wait for the balls to stop and use B to recalibrate.
 
-My partner Gao Xinyu (Felix) worked on wiring, latency diagnosis and checking the six-axis sensor directions against the mounted cue. [Felix’s Module 08 record](https://github.com/Felix-Gaoxinyu/iot-portfolio/blob/main/Module08/README.md)
+### How our team divided the work
+
+| Member and individual record | Contribution |
+|---|---|
+| [Mei Zhengyong](https://github.com/SuYLanM/-iot-portfolio-mei-zhengyong/tree/main/Module08) | Maintained this project repository, adapted game control to the mounted StickS3, tested the browser game and recorded photographs, data and the demo video. Presented the controls and main features. |
+| [Gao Xinyu (Felix)](https://github.com/Felix-Gaoxinyu/iot-portfolio/tree/main/Module08) | Wired the MiniKit, level shifter and HUB75, investigated latency and checked the IMU axes against cue rotation and forward motion. |
+| [Yu Zhenning](https://github.com/LudwigMo/sensorik-aktorik-portfolio/blob/main/Module08/README.md) | Explored Unreal Engine 5 and Blender, prepared and imported 3D models, helped develop and test the second prototype, and reviewed requirements and integration options. |
+| [Feng Haocheng](https://github.com/HaochengFeng1217/sensors-portfolio/tree/main/Module08) | Built the second browser game and its USB and Direct Wi-Fi bridges, implemented two-player feedback and documented aim, stroke and timing measurements. |
+
+[Team record and prototype comparison](../Final%20Project/docs/team.md)
 
 ### Architecture and safe state
 
@@ -36,7 +45,7 @@ These are observations from our team’s tests. I used them to decide what to ch
 
 **Stakeholder and requirements.** Our intended user was a player trying the game with a physical cue. I translated that into checks for controllable aiming, a stable lock, one shot per stroke, visible feedback and safe recovery after signal loss.
 
-**Team and track.** We used Track A with local control. Felix and I worked across the hardware and game boundary. His mounting checks helped me choose the motion signals to use in the software. My role covered game testing, code adaptation, evidence collection and the operating demonstration.
+**Team and track.** Our four-person team used Track A with local control. Yu and Feng explored a second game prototype with USB and Direct Wi-Fi. Felix and I worked across the hardware and game boundary. His mounting checks helped me choose the motion signals to use in the software. My role covered game testing, code adaptation, evidence collection and the operating demonstration.
 
 ### Study log and evidence
 

@@ -16,11 +16,8 @@ Motion Pool uses a local Track A architecture. The cue node reads the BMI270 at 
 
 The laptop filters the gyro signal and detects strikes. The MiniKit locally limits brightness and checks for lost wireless data, invalid sensor status and a stale PC heartbeat. It keeps those display protections while powered if the game stops sending commands. A controller link fault disables new hardware shots. Recovery returns the game to aiming and requires fresh input. Firmware-side motion filtering remains open. See `Module08/docs/protocol.md`, `pc-game-serial.md` and `project-checklist-validation.md` in the source archive.
 
-## Before submitting
+## Project records
 
-1. Confirm the LMS deadline and submission route. The project has a shared set of deliverables. Each member keeps an individual portfolio and reflection.
-2. Add the confirmed team roster and division of work to the shared repository in `docs/team.md`. This entry records only the individual role supplied for this package.
-3. Record or assemble the full video with narration, the game and panel responding, measurements with units, and a visible failure/recovery demonstration. Confirm any video waiver with the instructor.
-4. Link these materials from the shared project README. Keep the individual reflection in the personal portfolio and update its links if copied to another repository.
+[Project home](../README.md) · [Team and responsibilities](../docs/team.md) · [Mei’s study log and reflection](../../Module08/README.md)
 
 [Module 8 instructions](https://github.com/iotempire/iotempire-teaching/blob/main/full-classes/hsbi-sensors-actuators-10d/modules/08-final-project.md)
