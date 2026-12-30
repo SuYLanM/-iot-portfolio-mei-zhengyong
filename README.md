@@ -26,10 +26,10 @@ roles are outside this allocation.
 
 ## Module 08 — Motion Pool
 
-[Watch the Motion Pool demo (MP4, 52.3 s)](https://raw.githubusercontent.com/SuYLanM/-iot-portfolio-mei-zhengyong/main/Final%20Project/submission/Motion-Pool-Demo-Clip.mp4) · [Team responsibilities](Final%20Project/docs/team.md)
+[Watch the Motion Pool demo (MP4, 52.3 s)](https://raw.githubusercontent.com/SuYLanM/Motion-Pool/main/submission/Motion-Pool-Demo-Clip.mp4) · [Team responsibilities](https://github.com/SuYLanM/Motion-Pool/blob/main/docs/team.md)
 
 - [Module 08](Module08/README.md) — my game tests, software changes, evidence, presentation and reflection.
-- [Final Project](Final%20Project/README.md) — shared release, setup guide, source code, video, slides and measurements.
+- [Final Project](https://github.com/SuYLanM/Motion-Pool) — shared release, setup guide, source code, video, slides and measurements.
 
 ## Module 01 Hardware Experiments
 
